@@ -199,18 +199,99 @@
     .clients-page-status { color: #66716d; font-size: 14px; min-width: 145px; text-align: center; }
     [data-client-card][hidden] { display: none !important; }
 
-    .insight-detail {
-      margin-top: 18px;
-      padding: 20px;
-      border-left: 3px solid #b68b4c;
-      background: #fff;
-      border-radius: 3px;
-    }
+    /* Insight articles open as accessible, focused dialog pop-ups. */
     .insight-detail[hidden] { display: none !important; }
-    .insight-detail p { margin-bottom: 12px; }
-    .insight-detail-list { padding-left: 21px; margin: 0 0 15px; }
-    .insight-detail-list li { margin-bottom: 7px; color: #666; }
+    .insight-detail:not([hidden]) {
+      position: fixed;
+      z-index: 10050;
+      inset: 50% auto auto 50%;
+      transform: translate(-50%, -50%);
+      width: min(760px, calc(100vw - 32px));
+      max-height: min(82vh, 760px);
+      overflow: auto;
+      overscroll-behavior: contain;
+      padding: clamp(22px, 4vw, 38px);
+      border: 1px solid #d7c6a5;
+      border-top: 5px solid #b68b4c;
+      border-radius: 16px;
+      background: #fff;
+      color: #26352f;
+      box-shadow: 0 24px 80px rgba(11, 28, 23, .28);
+    }
+    .insight-detail:not([hidden])::before {
+      content: "";
+      position: fixed;
+      z-index: -1;
+      inset: -100vh -100vw;
+      background: rgba(13, 29, 25, .72);
+      backdrop-filter: blur(3px);
+    }
+    .insight-detail p { margin-bottom: 14px; color: #35443e; line-height: 1.75; }
+    .insight-detail-list { padding-left: 22px; margin: 0 0 18px; }
+    .insight-detail-list li { margin-bottom: 8px; color: #35443e; line-height: 1.6; }
+    .insight-dialog-close {
+      position: sticky; top: 0; float: right; z-index: 2;
+      margin: -10px -8px 8px 16px; padding: 8px 14px;
+      border: 1px solid #1f3d35; border-radius: 999px;
+      background: #1f3d35; color: #fff; font-weight: 700; cursor: pointer;
+    }
+    .insight-dialog-close:hover { background: #b68b4c; border-color: #b68b4c; }
     .insight-toggle { border: 0; cursor: pointer; }
+
+    /* Cohesive Raha palette, readable typography and polished section surfaces. */
+    :root { --raha-forest: #193b32; --raha-forest-deep: #102b24; --raha-gold: #bd9658; --raha-ink: #26352f; --raha-muted: #52635c; --raha-paper: #f5f7f4; }
+    html { scroll-behavior: smooth; }
+    body { color: var(--raha-ink); background: var(--raha-paper); font-size: 16px; line-height: 1.7; }
+    p, li { color: var(--raha-muted); }
+    h1, h2, h3, h4, h5, h6 { color: var(--raha-forest-deep); line-height: 1.28; font-weight: 650; }
+    .ftco-section { background-color: var(--raha-paper); }
+    .ftco-section.bg-light, section.bg-light { background-color: #edf2ee !important; }
+    .heading-section { max-width: 100%; }
+    .heading-section p { max-width: 760px; margin-left: auto; margin-right: auto; }
+    .heading-section:not(.text-center) p { margin-left: 0; }
+    .subheading { color: #9a7138 !important; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
+    .btn-primary { background: var(--raha-forest) !important; border-color: var(--raha-forest) !important; color: #fff !important; }
+    .btn-primary:hover, .btn-primary:focus { background: var(--raha-forest-deep) !important; border-color: var(--raha-gold) !important; }
+    .btn-secondary { background: var(--raha-gold) !important; border-color: var(--raha-gold) !important; color: #172b24 !important; }
+    a { color: #176b5a; }
+    a:hover { color: #9a7138; }
+    .hero-wrap .overlay { background: linear-gradient(90deg, rgba(12,35,29,.88), rgba(12,35,29,.55) 62%, rgba(12,35,29,.28)); }
+    #home-section .slider-text { text-align: left; }
+    #home-section .slider-text h1 { color: #fff; max-width: 760px; font-size: clamp(2.35rem, 5vw, 4.1rem); line-height: 1.13; text-shadow: 0 2px 14px rgba(0,0,0,.22); }
+    #home-section .slider-text .subheading { color: #f0cf95 !important; }
+    #home-section .slider-text p { color: #f5f7f5; max-width: 680px; font-size: 1.08rem; }
+    .property-card, .blog-entry, .specialist-service-card, .department-wrap, .media.block-6.services {
+      height: 100%; border: 1px solid #dce5de; border-radius: 12px;
+      background: #fff; box-shadow: 0 8px 26px rgba(25,59,50,.07);
+    }
+    .blog-entry { display: flex; flex-direction: column; overflow: hidden; }
+    .blog-entry .text { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
+    .blog-entry .text > p:last-of-type { margin-top: auto; }
+    #blog-section .row.d-flex > [class*="col-"] { display: flex; margin-bottom: 26px; }
+    #blog-section .blog-entry { width: 100%; }
+    #blog-section .block-20 { min-height: 220px; background-position: center; background-size: cover; }
+    #clients-section [data-client-card] { display: flex; }
+    #clients-section .property-card { display: flex; flex-direction: column; width: 100%; }
+    #clients-section .property-card-body { display: flex; flex: 1; flex-direction: column; }
+    #clients-section .property-card-body .property-link { margin-top: auto; }
+    .property-card h3 { min-height: 54px; }
+    .property-card p { min-height: 84px; }
+    .specialist-service-card, .department-wrap { padding: 24px !important; }
+    .specialist-service-card:hover, .property-card:hover, .blog-entry:hover, .department-wrap:hover { border-color: #c8ad7c; }
+    .top { background: var(--raha-forest-deep) !important; }
+    .top a { color: #fff; }
+    .ftco-footer { background-color: var(--raha-forest-deep) !important; }
+    :focus-visible { outline: 3px solid #c18f43 !important; outline-offset: 3px; }
+    button:disabled { cursor: not-allowed; }
+    @media (max-width: 767px) {
+      #home-section .slider-text { text-align: center; }
+      #home-section .slider-text p { margin-left: auto; margin-right: auto; }
+      #clients-section .property-card h3, #clients-section .property-card p { min-height: 0; }
+      .insight-detail:not([hidden]) { max-height: 88vh; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
 </style>
 </head>
 <body data-offset="300" data-spy="scroll" data-target=".site-navbar-target">
@@ -1205,7 +1286,7 @@
 <div class="row d-flex">
 <div class="col-md-4 ftco-animate">
 <div class="blog-entry">
-<a class="block-20" style="background-image: url('images/image_1.jpg');"></a>
+<div aria-hidden="true" class="block-20" style="background-image: url('images/image_1.jpg');"></div>
 <div class="text d-block">
 <div class="meta mb-3">
 <div>Hotel Development</div>
@@ -1219,7 +1300,7 @@
 </div>
 <div class="col-md-4 ftco-animate">
 <div class="blog-entry">
-<a class="block-20" style="background-image: url('images/image_2.jpg');"></a>
+<div aria-hidden="true" class="block-20" style="background-image: url('images/image_2.jpg');"></div>
 <div class="text d-block">
 <div class="meta mb-3">
 <div>Hotel Franchising</div>
@@ -1233,7 +1314,7 @@
 </div>
 <div class="col-md-4 ftco-animate">
 <div class="blog-entry">
-<a class="block-20" style="background-image: url('images/image_3.jpg');"></a>
+<div aria-hidden="true" class="block-20" style="background-image: url('images/image_3.jpg');"></div>
 <div class="text d-block">
 <div class="meta mb-3">
 <div>Business Management</div>
@@ -1602,22 +1683,73 @@
 })();
 </script><script>
 (function () {
-  var buttons = document.querySelectorAll("#blog-section .insight-toggle");
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("#blog-section .insight-toggle"));
+  var activeButton = null;
+  var previousFocus = null;
+
+  function closeDialog() {
+    if (!activeButton) return;
+    var button = activeButton;
+    var panel = document.getElementById(button.getAttribute("aria-controls"));
+    if (panel) {
+      panel.hidden = true;
+      panel.removeAttribute("role");
+      panel.removeAttribute("aria-modal");
+      var close = panel.querySelector(".insight-dialog-close");
+      if (close) close.remove();
+    }
+    button.setAttribute("aria-expanded", "false");
+    button.textContent = "Read More";
+    activeButton = null;
+    document.body.style.overflow = "";
+    (previousFocus || button).focus();
+    previousFocus = null;
+  }
+
   buttons.forEach(function (button) {
     button.addEventListener("click", function () {
-      var panelId = button.getAttribute("aria-controls");
-      var panel = document.getElementById(panelId);
+      if (activeButton) closeDialog();
+      var panel = document.getElementById(button.getAttribute("aria-controls"));
       if (!panel) return;
-
-      var isOpen = button.getAttribute("aria-expanded") === "true";
-      button.setAttribute("aria-expanded", String(!isOpen));
-      panel.hidden = isOpen;
-      button.textContent = isOpen ? "Read More" : "Show Less";
-
-      if (!isOpen) {
-        panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      previousFocus = button;
+      activeButton = button;
+      panel.hidden = false;
+      panel.setAttribute("role", "dialog");
+      panel.setAttribute("aria-modal", "true");
+      var title = panel.parentElement.querySelector("h3");
+      if (title) {
+        panel.setAttribute("aria-label", title.textContent.trim());
+      } else {
+        panel.setAttribute("aria-label", "Industry insight details");
       }
+      var close = document.createElement("button");
+      close.type = "button";
+      close.className = "insight-dialog-close";
+      close.textContent = "Close ×";
+      close.setAttribute("aria-label", "Close article details");
+      close.addEventListener("click", closeDialog);
+      panel.insertBefore(close, panel.firstChild);
+      button.setAttribute("aria-expanded", "true");
+      button.textContent = "Show Less";
+      document.body.style.overflow = "hidden";
+      close.focus();
     });
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (!activeButton) return;
+    var panel = document.getElementById(activeButton.getAttribute("aria-controls"));
+    if (!panel) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      closeDialog();
+    } else if (event.key === "Tab") {
+      var focusable = panel.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])');
+      if (!focusable.length) return;
+      var first = focusable[0], last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    }
   });
 })();
 </script></body>
