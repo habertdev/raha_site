@@ -1,26 +1,24 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-  <title>Raha HotelConsult Uganda | Hospitality Consultants</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="Raha HotelConsult Uganda provides hospitality consulting, hotel development, franchise brokerage and management advisory services.">
-
-  <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-  <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-  <link rel="stylesheet" href="css/animate.css">
-  <link rel="stylesheet" href="css/owl.carousel.min.css">
-  <link rel="stylesheet" href="css/owl.theme.default.min.css">
-  <link rel="stylesheet" href="css/magnific-popup.css">
-  <link rel="stylesheet" href="css/aos.css">
-  <link rel="stylesheet" href="css/ionicons.min.css">
-  <link rel="stylesheet" href="css/flaticon.css">
-  <link rel="stylesheet" href="css/icomoon.css">
-  <link rel="stylesheet" href="css/style.css">
-
-  <style>
+<title>Raha HotelConsult Uganda | Hospitality Consultants</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="Raha HotelConsult Uganda provides hospitality consulting, hotel development, franchise brokerage and management advisory services." name="description"/>
+<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet"/>
+<link href="css/open-iconic-bootstrap.min.css" rel="stylesheet"/>
+<link href="css/animate.css" rel="stylesheet"/>
+<link href="css/owl.carousel.min.css" rel="stylesheet"/>
+<link href="css/owl.theme.default.min.css" rel="stylesheet"/>
+<link href="css/magnific-popup.css" rel="stylesheet"/>
+<link href="css/aos.css" rel="stylesheet"/>
+<link href="css/ionicons.min.css" rel="stylesheet"/>
+<link href="css/flaticon.css" rel="stylesheet"/>
+<link href="css/icomoon.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<style>
     .whatsapp-float {
       position: fixed;
       right: 24px;
@@ -127,1221 +125,1363 @@
         min-height: 280px;
       }
     }
-  </style>
+
+    .property-card {
+      height: 100%;
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid #e9ecef;
+      border-radius: 8px;
+      box-shadow: 0 5px 22px rgba(0,0,0,.05);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .property-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0,0,0,.10);
+    }
+    .property-photo {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background: #e9ecef;
+    }
+    .property-card-body { padding: 22px; }
+    .property-number {
+      display: inline-block;
+      margin-bottom: 8px;
+      color: #999;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+    }
+    .property-card h3 {
+      min-height: 54px;
+      margin-bottom: 10px;
+      font-size: 19px;
+      line-height: 1.4;
+    }
+    .property-card p {
+      min-height: 84px;
+      margin-bottom: 16px;
+      color: #666;
+      font-size: 14px;
+    }
+    .property-link {
+      display: inline-block;
+      color: #1b7e78;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .property-link:hover { color: #125d59; text-decoration: underline; }
+    @media (max-width: 767px) {
+      .property-photo { height: 210px; }
+      .property-card h3, .property-card p { min-height: 0; }
+    }
+
+  
+    .property-photo-placeholder {
+      display: flex; align-items: center; justify-content: center;
+      padding: 20px; background: linear-gradient(135deg, #eef1f3, #dfe5e8);
+      color: #68737b; font-size: 13px; font-weight: 600; text-align: center;
+    }
+    .clients-carousel-controls {
+      display: flex; align-items: center; justify-content: center;
+      gap: 22px; margin: 12px 0 28px;
+    }
+    .clients-arrow {
+      width: 46px; height: 46px; border: 0; border-radius: 50%;
+      background: #1f3d35; color: #fff; font-size: 32px; line-height: 1;
+      cursor: pointer; transition: background .2s ease, transform .2s ease;
+    }
+    .clients-arrow:hover:not(:disabled) { background: #b68b4c; transform: translateY(-2px); }
+    .clients-arrow:disabled { opacity: .35; cursor: not-allowed; }
+    .clients-page-status { color: #66716d; font-size: 14px; min-width: 145px; text-align: center; }
+    [data-client-card][hidden] { display: none !important; }
+
+    .insight-detail {
+      margin-top: 18px;
+      padding: 20px;
+      border-left: 3px solid #b68b4c;
+      background: #fff;
+      border-radius: 3px;
+    }
+    .insight-detail[hidden] { display: none !important; }
+    .insight-detail p { margin-bottom: 12px; }
+    .insight-detail-list { padding-left: 21px; margin: 0 0 15px; }
+    .insight-detail-list li { margin-bottom: 7px; color: #666; }
+    .insight-toggle { border: 0; cursor: pointer; }
+</style>
 </head>
-
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-
-  <!-- TOP BAR -->
-  <div class="py-1 bg-black top">
-    <div class="container">
-      <div class="row d-flex align-items-center">
-
-        <div class="col-md-4 topper d-flex align-items-center">
-          <div class="icon mr-2 d-flex justify-content-center align-items-center">
-            <span class="icon-phone2"></span>
-          </div>
-          <span class="text">
-            <a href="tel:+256772642101">+256 772 642101</a>
-          </span>
-        </div>
-
-        <div class="col-md-4 topper d-flex align-items-center">
-          <div class="icon mr-2 d-flex justify-content-center align-items-center">
-            <span class="icon-paper-plane"></span>
-          </div>
-          <span class="text">
-            <a href="mailto:habertmbere@gmail.com">habertmbere@gmail.com</a>
-          </span>
-        </div>
-
-        <div class="col-md-4 topper d-flex align-items-center justify-content-end">
-          <p class="mb-0 register-link">
-            <a href="#appointment-section">Free Consultation</a>
-          </p>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- NAVIGATION -->
-  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light site-navbar-target" id="ftco-navbar">
-    <div class="container">
-
-      <a class="navbar-brand" href="#home-section">Raha HotelConsult</a>
-
-      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle"
-              type="button"
-              data-toggle="collapse"
-              data-target="#ftco-nav"
-              aria-controls="ftco-nav"
-              aria-expanded="false"
-              aria-label="Toggle navigation">
-        <span class="oi oi-menu"></span> Menu
+<body data-offset="300" data-spy="scroll" data-target=".site-navbar-target">
+<!-- TOP BAR -->
+<div class="py-1 bg-black top">
+<div class="container">
+<div class="row d-flex align-items-center">
+<div class="col-md-4 topper d-flex align-items-center">
+<div class="icon mr-2 d-flex justify-content-center align-items-center">
+<span class="icon-phone2"></span>
+</div>
+<span class="text">
+<a href="tel:+256772642101">+256 772 642101</a>
+</span>
+</div>
+<div class="col-md-4 topper d-flex align-items-center">
+<div class="icon mr-2 d-flex justify-content-center align-items-center">
+<span class="icon-paper-plane"></span>
+</div>
+<span class="text">
+<a href="mailto:habertmbere@gmail.com">habertmbere@gmail.com</a>
+</span>
+</div>
+<div class="col-md-4 topper d-flex align-items-center justify-content-end">
+<p class="mb-0 register-link">
+<a href="#appointment-section">Free Consultation</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light site-navbar-target" id="ftco-navbar">
+<div class="container">
+<a class="navbar-brand" href="#home-section">Raha HotelConsult</a>
+<button aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" data-target="#ftco-nav" data-toggle="collapse" type="button">
+<span class="oi oi-menu"></span> Menu
       </button>
-
-      <div class="collapse navbar-collapse" id="ftco-nav">
-        <ul class="navbar-nav nav ml-auto">
-          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-          <li class="nav-item"><a href="#services-section" class="nav-link"><span>Services</span></a></li>
-          <li class="nav-item"><a href="#solutions-section" class="nav-link"><span>Solutions</span></a></li>
-          <li class="nav-item"><a href="#blog-section" class="nav-link"><span>Insights</span></a></li>
-          <li class="nav-item"><a href="#founder-section" class="nav-link"><span>Founder</span></a></li>
-          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-          <li class="nav-item cta mr-md-2"><a href="#appointment-section" class="nav-link">Book Consultation</a></li>
-        </ul>
-      </div>
-
-    </div>
-  </nav>
-
-  <!-- HERO SECTION -->
-  <section class="hero-wrap js-fullheight"
-           id="home-section"
-           style="background-image: url('images/bg_3.jpg');"
-           data-section="home"
-           data-stellar-background-ratio="0.5">
-
-    <div class="overlay"></div>
-
-    <div class="container">
-      <div class="row no-gutters slider-text js-fullheight align-items-center justify-content-start" data-scrollax-parent="true">
-        <div class="col-md-8 pt-5 ftco-animate">
-          <div class="mt-5">
-
-            <span class="subheading">Welcome to Raha HotelConsult Uganda</span>
-
-            <h1 class="mb-4">
+<div class="collapse navbar-collapse" id="ftco-nav">
+<ul class="navbar-nav nav ml-auto">
+<li class="nav-item"><a class="nav-link" href="#home-section"><span>Home</span></a></li>
+<li class="nav-item"><a class="nav-link" href="#about-section"><span>About</span></a></li>
+<li class="nav-item"><a class="nav-link" href="#services-section"><span>Services</span></a></li>
+<li class="nav-item"><a class="nav-link" href="#solutions-section"><span>Solutions</span></a></li>
+<li class="nav-item"><a class="nav-link" href="#blog-section"><span>Insights</span></a></li>
+<li class="nav-item"><a class="nav-link" href="#founder-section"><span>Founder</span></a></li>
+<li class="nav-item"><a class="nav-link" href="#clients-section"><span>Our Clients</span></a></li><li class="nav-item"><a class="nav-link" href="#contact-section"><span>Contact</span></a></li>
+<li class="nav-item cta mr-md-2"><a class="nav-link" href="#appointment-section">Book Consultation</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<!-- HERO SECTION -->
+<section class="hero-wrap js-fullheight" data-section="home" data-stellar-background-ratio="0.5" id="home-section" style="background-image: url('images/bg_3.jpg');">
+<div class="overlay"></div>
+<div class="container">
+<div class="row no-gutters slider-text js-fullheight align-items-center justify-content-start" data-scrollax-parent="true">
+<div class="col-md-8 pt-5 ftco-animate">
+<div class="mt-5">
+<span class="subheading">Welcome to Raha HotelConsult Uganda</span>
+<h1 class="mb-4">
               Hospitality Consultants
-              <br>&amp; Hotel Franchise Brokers
+              <br/>&amp; Hotel Franchise Brokers
             </h1>
-
-            <p class="mb-4">
+<p class="mb-4">
               Disruptive Hotel Business Consultants, Pre-opening Specialists,
               Market Entry Advisors and Hotel Business Turnaround Experts.
             </p>
-
-            <p>
-              <a href="#appointment-section" class="btn btn-primary py-3 px-4">Book a Consultation</a>
-              <a href="#services-section" class="btn btn-secondary py-3 px-4">Explore Services</a>
-              <a href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20make%20an%20inquiry."
-                 class="whatsapp-inline" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-            </p>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT SECTION -->
-  <section class="ftco-counter img ftco-section ftco-no-pt ftco-no-pb" id="about-section">
-    <div class="container">
-      <div class="row d-flex">
-
-        <div class="col-md-6 col-lg-5 d-flex">
-          <div class="img d-flex align-self-stretch align-items-center"
-               style="background-image: url('images/about.jpg');">
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-7 pl-lg-5 py-md-5">
-          <div class="py-md-5">
-            <div class="row justify-content-start pb-3">
-              <div class="col-md-12 heading-section ftco-animate p-4 p-lg-5">
-
-                <span class="subheading">About Us</span>
-                <h2 class="mb-4">We Are <span>Raha HotelConsult</span> Uganda</h2>
-
-                <p>
+<p>
+<a class="btn btn-primary py-3 px-4" href="#appointment-section">Book a Consultation</a>
+<a class="btn btn-secondary py-3 px-4" href="#services-section">Explore Services</a>
+<a class="whatsapp-inline" href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20make%20an%20inquiry." rel="noopener noreferrer" target="_blank">WhatsApp Us</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT SECTION -->
+<section class="ftco-counter img ftco-section ftco-no-pt ftco-no-pb" id="about-section">
+<div class="container">
+<div class="row d-flex">
+<div class="col-md-6 col-lg-5 d-flex">
+<div class="img d-flex align-self-stretch align-items-center" style="background-image: url('images/about.jpg');">
+</div>
+</div>
+<div class="col-md-6 col-lg-7 pl-lg-5 py-md-5">
+<div class="py-md-5">
+<div class="row justify-content-start pb-3">
+<div class="col-md-12 heading-section ftco-animate p-4 p-lg-5">
+<span class="subheading">About Us</span>
+<h2 class="mb-4">We Are <span>Raha HotelConsult</span> Uganda</h2>
+<p>
                   Raha HotelConsult Uganda, a subsidiary of Raha Systems
                   Limited, was incorporated in Uganda in 2006 as a
                   hospitality business consultancy company.
                 </p>
-
-                <p>
+<p>
                   We provide expert advice, industry knowledge and strategic
                   guidance to stakeholders in the tourism and hospitality
                   industry across Uganda and the Great Lakes region.
                 </p>
-
-                <p>
+<p>
                   Our expertise covers hotel pre-opening, market entry,
                   business turnaround and international hotel franchise
                   brokerage.
                 </p>
-
-                <p>
+<p>
                   We support investors from the initial development stage
                   through to successful hotel operations.
                 </p>
-
-                <p>
-                  <a href="#appointment-section" class="btn btn-primary py-3 px-4">Make an Appointment</a>
-                  <a href="#contact-section" class="btn btn-secondary py-3 px-4">Contact Us</a>
-                </p>
-
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT THE FOUNDER -->
-  <section class="ftco-section founder-section" id="founder-section">
-    <div class="container">
-      <div class="row align-items-center">
-
-        <div class="col-md-5 mb-4 mb-md-0">
-          <div class="founder-photo" role="img" aria-label="Igongo photograph"></div>
-        </div>
-
-        <div class="col-md-7 pl-md-5">
-          <div class="heading-section">
-            <span class="subheading">Leadership</span>
-            <h2 class="mb-4">About the Founder</h2>
-
-            <p>
+<p>
+<a class="btn btn-primary py-3 px-4" href="#appointment-section">Make an Appointment</a>
+<a class="btn btn-secondary py-3 px-4" href="#contact-section">Contact Us</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT THE FOUNDER -->
+<section class="ftco-section founder-section" id="founder-section">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-md-5 mb-4 mb-md-0">
+<div aria-label="Igongo photograph" class="founder-photo" role="img"></div>
+</div>
+<div class="col-md-7 pl-md-5">
+<div class="heading-section">
+<span class="subheading">Leadership</span>
+<h2 class="mb-4">About the Founder</h2>
+<p>
               Raha HotelConsult Uganda is part of Raha Systems Limited,
               a Ugandan company established in 2006. The company brings
               together hospitality knowledge and practical business
               advisory to support hotel owners, investors, developers
               and operators.
             </p>
-
-            <p>
+<p>
               This section is reserved for the founder's personal profile,
               professional background and leadership vision.
             </p>
-
-            <p>
-              <a href="#appointment-section" class="btn btn-primary py-3 px-4">Book a Consultation</a>
-              <a class="whatsapp-inline"
-                 href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20make%20an%20inquiry."
-                 target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- WHY CHOOSE US -->
-  <section class="ftco-section ftco-no-pt ftco-no-pb ftco-services-2 bg-light" id="solutions-section">
-    <div class="container">
-      <div class="row d-flex">
-
-        <div class="col-md-7 py-5">
-          <div class="py-lg-5">
-
-            <div class="row justify-content-center pb-5">
-              <div class="col-md-12 heading-section ftco-animate">
-                <span class="subheading">Our Expertise</span>
-                <h2 class="mb-3">Why Choose Raha?</h2>
-                <p>
+<p>
+<a class="btn btn-primary py-3 px-4" href="#appointment-section">Book a Consultation</a>
+<a class="whatsapp-inline" href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20make%20an%20inquiry." rel="noopener noreferrer" target="_blank">WhatsApp Us</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- WHY CHOOSE US -->
+<section class="ftco-section ftco-no-pt ftco-no-pb ftco-services-2 bg-light" id="solutions-section">
+<div class="container">
+<div class="row d-flex">
+<div class="col-md-7 py-5">
+<div class="py-lg-5">
+<div class="row justify-content-center pb-5">
+<div class="col-md-12 heading-section ftco-animate">
+<span class="subheading">Our Expertise</span>
+<h2 class="mb-3">Why Choose Raha?</h2>
+<p>
                   Our network of independent hospitality professionals
                   combines extensive industry experience with practical,
                   profit-oriented advisory solutions.
                 </p>
-              </div>
-            </div>
-
-            <div class="row">
-
-              <div class="col-md-6 d-flex align-self-stretch ftco-animate">
-                <div class="media block-6 services d-flex">
-                  <div class="icon justify-content-center align-items-center d-flex"><span class="icon-briefcase"></span></div>
-                  <div class="media-body pl-md-4">
-                    <h3 class="heading mb-3">Industry Experience</h3>
-                    <p>Experienced hospitality professionals with extensive hands-on industry knowledge.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-6 d-flex align-self-stretch ftco-animate">
-                <div class="media block-6 services d-flex">
-                  <div class="icon justify-content-center align-items-center d-flex"><span class="icon-globe"></span></div>
-                  <div class="media-body pl-md-4">
-                    <h3 class="heading mb-3">Regional &amp; International Reach</h3>
-                    <p>Hospitality expertise serving Uganda, the Great Lakes region and international assignments.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-6 d-flex align-self-stretch ftco-animate">
-                <div class="media block-6 services d-flex">
-                  <div class="icon justify-content-center align-items-center d-flex"><span class="icon-line-chart"></span></div>
-                  <div class="media-body pl-md-4">
-                    <h3 class="heading mb-3">Practical Solutions</h3>
-                    <p>Actionable, cost-effective strategies designed to improve business performance and profitability.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-6 d-flex align-self-stretch ftco-animate">
-                <div class="media block-6 services d-flex">
-                  <div class="icon justify-content-center align-items-center d-flex"><span class="icon-users"></span></div>
-                  <div class="media-body pl-md-4">
-                    <h3 class="heading mb-3">Professional Team</h3>
-                    <p>A multidisciplinary network of hospitality consultants and senior industry leaders.</p>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-        <!-- FREE CONSULTATION FORM -->
-        <div class="col-md-5 d-flex" id="appointment-section">
-          <div class="appointment-wrap bg-white p-4 p-md-5 d-flex align-items-center">
-
-            <form id="email-form-1"
-                  data-email-form="true"
-                  action="https://formsubmit.app/f/gzgypw2552"
-                  method="POST"
-                  class="appointment-form ftco-animate">
-
-              <h3>Free Consultation</h3>
-              <div class="form-email-status" role="status" aria-live="polite"></div>
-
-              <div aria-hidden="true" style="position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden;">
-                <label>Leave this field empty
-                  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
-                </label>
-              </div>
-
-              <div class="form-group">
-                <input type="text" name="name" class="form-control" placeholder="Full Name" required>
-              </div>
-
-              <div class="form-group">
-                <input type="tel" name="phone" class="form-control" placeholder="Phone Number" required>
-              </div>
-
-              <div class="form-group">
-                <input type="email" name="email" class="form-control" placeholder="Email Address" required>
-              </div>
-
-              <div class="form-group">
-                <input type="text" name="company" class="form-control" placeholder="Company Name">
-              </div>
-
-              <div class="form-group">
-                <div class="form-field">
-                  <div class="select-wrap">
-                    <div class="icon"><span class="ion-ios-arrow-down"></span></div>
-
-                    <select name="service" class="form-control" required>
-                      <option value="">Select a Service</option>
-                      <option value="Hotel Franchise Brokerage">Hotel Franchise Brokerage</option>
-                      <option value="Hotel Pre-opening">Hotel Pre-opening</option>
-                      <option value="Market Entry Consulting">Market Entry Consulting</option>
-                      <option value="Business Turnaround">Business Turnaround</option>
-                      <option value="Development Specialists">Development Specialists</option>
-                      <option value="Operations and Management">Operations &amp; Management</option>
-                      <option value="Asset Management">Asset Management</option>
-                      <option value="Litigation Support">Litigation Support</option>
-                      <option value="Custom Solutions">Custom Solutions</option>
-                      <option value="Strategic Asset &amp; Capital Planning">Strategic Asset &amp; Capital Planning</option>
-                      <option value="Hotel Acquisition &amp; Financing">Hotel Acquisition &amp; Financing</option>
-                      <option value="Brand Services &amp; Operator Selection">Brand Services &amp; Operator Selection</option>
-                      <option value="Restaurant, Bar &amp; Food Service">Restaurant, Bar &amp; Food Service</option>
-                      <option value="Financial &amp; Business Analysis">Financial &amp; Business Analysis</option>
-                      <option value="Sales, Marketing &amp; Revenue Management">Sales, Marketing &amp; Revenue Management</option>
-                      <option value="Executive Search &amp; Human Resources">Executive Search &amp; Human Resources</option>
-                      <option value="Facilities Management &amp; Engineering">Facilities Management &amp; Engineering</option>
-                      <option value="Management &amp; Organisation Assessment">Management &amp; Organisation Assessment</option>
-                      <option value="Spas, Wellness &amp; Recreation">Spas, Wellness &amp; Recreation</option>
-                      <option value="Risk Management &amp; Security">Risk Management &amp; Security</option>
-                      <option value="Development, Site Selection &amp; Valuation">Development, Site Selection &amp; Valuation</option>
-                    </select>
-
-                  </div>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <div class="input-wrap">
-                  <div class="icon"><span class="ion-md-calendar"></span></div>
-                  <input type="date" name="appointment_date" class="form-control">
-                </div>
-              </div>
-
-              <div class="form-group">
-                <textarea name="message" class="form-control" rows="4" maxlength="650"
-                          placeholder="Please elaborate on your specific requirements" required></textarea>
-              </div>
-
-              <div class="form-group">
-                <input type="submit" value="Request Consultation" class="btn btn-secondary py-3 px-4">
-              </div>
-
-              <input type="hidden" name="_subject" value="Raha HotelConsult Website - Consultation Request">
-            </form>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CALL TO ACTION -->
-  <section class="ftco-intro img" style="background-image: url('images/bg_2.jpg');">
-    <div class="overlay"></div>
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-md-9 text-center">
-          <h2>Growing Your Hospitality Business</h2>
-          <p>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 d-flex align-self-stretch ftco-animate">
+<div class="media block-6 services d-flex">
+<div class="icon justify-content-center align-items-center d-flex"><span class="icon-briefcase"></span></div>
+<div class="media-body pl-md-4">
+<h3 class="heading mb-3">Industry Experience</h3>
+<p>Experienced hospitality professionals with extensive hands-on industry knowledge.</p>
+</div>
+</div>
+</div>
+<div class="col-md-6 d-flex align-self-stretch ftco-animate">
+<div class="media block-6 services d-flex">
+<div class="icon justify-content-center align-items-center d-flex"><span class="icon-globe"></span></div>
+<div class="media-body pl-md-4">
+<h3 class="heading mb-3">Regional &amp; International Reach</h3>
+<p>Hospitality expertise serving Uganda, the Great Lakes region and international assignments.</p>
+</div>
+</div>
+</div>
+<div class="col-md-6 d-flex align-self-stretch ftco-animate">
+<div class="media block-6 services d-flex">
+<div class="icon justify-content-center align-items-center d-flex"><span class="icon-line-chart"></span></div>
+<div class="media-body pl-md-4">
+<h3 class="heading mb-3">Practical Solutions</h3>
+<p>Actionable, cost-effective strategies designed to improve business performance and profitability.</p>
+</div>
+</div>
+</div>
+<div class="col-md-6 d-flex align-self-stretch ftco-animate">
+<div class="media block-6 services d-flex">
+<div class="icon justify-content-center align-items-center d-flex"><span class="icon-users"></span></div>
+<div class="media-body pl-md-4">
+<h3 class="heading mb-3">Professional Team</h3>
+<p>A multidisciplinary network of hospitality consultants and senior industry leaders.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- FREE CONSULTATION FORM -->
+<div class="col-md-5 d-flex" id="appointment-section">
+<div class="appointment-wrap bg-white p-4 p-md-5 d-flex align-items-center">
+<form action="https://formsubmit.app/f/gzgypw2552" class="appointment-form ftco-animate" data-email-form="true" id="email-form-1" method="POST">
+<h3>Free Consultation</h3>
+<div aria-live="polite" class="form-email-status" role="status"></div>
+<div aria-hidden="true" style="position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden;">
+<label>Leave this field empty
+                  <input autocomplete="off" name="_gotcha" tabindex="-1" type="text"/>
+</label>
+</div>
+<div class="form-group">
+<input class="form-control" name="name" placeholder="Full Name" required="" type="text"/>
+</div>
+<div class="form-group">
+<input class="form-control" name="phone" placeholder="Phone Number" required="" type="tel"/>
+</div>
+<div class="form-group">
+<input class="form-control" name="email" placeholder="Email Address" required="" type="email"/>
+</div>
+<div class="form-group">
+<input class="form-control" name="company" placeholder="Company Name" type="text"/>
+</div>
+<div class="form-group">
+<div class="form-field">
+<div class="select-wrap">
+<div class="icon"><span class="ion-ios-arrow-down"></span></div>
+<select class="form-control" name="service" required="">
+<option value="">Select a Service</option>
+<option value="Hotel Franchise Brokerage">Hotel Franchise Brokerage</option>
+<option value="Hotel Pre-opening">Hotel Pre-opening</option>
+<option value="Market Entry Consulting">Market Entry Consulting</option>
+<option value="Business Turnaround">Business Turnaround</option>
+<option value="Development Specialists">Development Specialists</option>
+<option value="Operations and Management">Operations &amp; Management</option>
+<option value="Asset Management">Asset Management</option>
+<option value="Litigation Support">Litigation Support</option>
+<option value="Custom Solutions">Custom Solutions</option>
+<option value="Strategic Asset &amp; Capital Planning">Strategic Asset &amp; Capital Planning</option>
+<option value="Hotel Acquisition &amp; Financing">Hotel Acquisition &amp; Financing</option>
+<option value="Brand Services &amp; Operator Selection">Brand Services &amp; Operator Selection</option>
+<option value="Restaurant, Bar &amp; Food Service">Restaurant, Bar &amp; Food Service</option>
+<option value="Financial &amp; Business Analysis">Financial &amp; Business Analysis</option>
+<option value="Sales, Marketing &amp; Revenue Management">Sales, Marketing &amp; Revenue Management</option>
+<option value="Executive Search &amp; Human Resources">Executive Search &amp; Human Resources</option>
+<option value="Facilities Management &amp; Engineering">Facilities Management &amp; Engineering</option>
+<option value="Management &amp; Organisation Assessment">Management &amp; Organisation Assessment</option>
+<option value="Spas, Wellness &amp; Recreation">Spas, Wellness &amp; Recreation</option>
+<option value="Risk Management &amp; Security">Risk Management &amp; Security</option>
+<option value="Development, Site Selection &amp; Valuation">Development, Site Selection &amp; Valuation</option>
+</select>
+</div>
+</div>
+</div>
+<div class="form-group">
+<div class="input-wrap">
+<div class="icon"><span class="ion-md-calendar"></span></div>
+<input class="form-control" name="appointment_date" type="date"/>
+</div>
+</div>
+<div class="form-group">
+<textarea class="form-control" maxlength="650" name="message" placeholder="Please elaborate on your specific requirements" required="" rows="4"></textarea>
+</div>
+<div class="form-group">
+<input class="btn btn-secondary py-3 px-4" type="submit" value="Request Consultation"/>
+</div>
+<input name="_subject" type="hidden" value="Raha HotelConsult Website - Consultation Request"/>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CALL TO ACTION -->
+<section class="ftco-intro img" style="background-image: url('images/bg_2.jpg');">
+<div class="overlay"></div>
+<div class="container">
+<div class="row justify-content-center">
+<div class="col-md-9 text-center">
+<h2>Growing Your Hospitality Business</h2>
+<p>
             From concept to successful operations, we provide expert
             guidance to help investors, hotel owners and operators
             achieve their business objectives.
           </p>
-          <p class="mb-0">
-            <a href="#appointment-section" class="btn btn-white px-4 py-3">Speak to a Consultant</a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- OUR SERVICES -->
-  <section class="ftco-section ftco-no-pt ftco-no-pb" id="services-section">
-    <div class="container">
-      <div class="row justify-content-center py-5">
-        <div class="col-md-9 text-center heading-section ftco-animate">
-          <span class="subheading">What We Do</span>
-          <h2 class="mb-4">Hospitality Consulting Services</h2>
-          <p>We provide comprehensive advisory services to hotel owners, investors, developers, operators and hospitality businesses.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container-fluid px-0">
-      <div class="row no-gutters">
-
-        <div class="col-md-4 d-flex">
-          <div class="img img-dept align-self-stretch" style="background-image: url('images/dept-1.jpg');"></div>
-        </div>
-
-        <div class="col-md-8">
-          <div class="row no-gutters">
-
-            <div class="col-md-4">
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-building"></span></div>
-                  <h3>Development Specialists</h3>
-                  <p>Market feasibility, site selection, project management and hotel development from concept to start-up.</p>
-                </div>
-              </div>
-
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-briefcase"></span></div>
-                  <h3>Operations &amp; Management</h3>
-                  <p>Practical and cost-effective hospitality management strategies and operational solutions.</p>
-                </div>
-              </div>
-
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-bar-chart"></span></div>
-                  <h3>Asset Management</h3>
-                  <p>Strategic advisory services to improve hotel asset value, performance and investment returns.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-home"></span></div>
-                  <h3>Hotel Franchise Brokerage</h3>
-                  <p>Connecting local investors with suitable international hotel brands.</p>
-                </div>
-              </div>
-
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-globe"></span></div>
-                  <h3>Market Entry Consulting</h3>
-                  <p>Strategic guidance for hospitality investors entering new markets.</p>
-                </div>
-              </div>
-
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-line-chart"></span></div>
-                  <h3>Business Turnaround</h3>
-                  <p>Professional assessment and restructuring strategies for existing hospitality establishments.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-clipboard"></span></div>
-                  <h3>Pre-opening Consulting</h3>
-                  <p>Hands-on support for hotel preparation, operational readiness and successful launch.</p>
-                </div>
-              </div>
-
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-balance-scale"></span></div>
-                  <h3>Litigation Support</h3>
-                  <p>Expert testimony, professional mediation, arbitration and hospitality contract advisory.</p>
-                </div>
-              </div>
-
-              <div class="department-wrap p-4 ftco-animate">
-                <div class="text p-2 text-center">
-                  <div class="icon"><span class="icon-users"></span></div>
-                  <h3>Custom Solutions</h3>
-                  <p>Tailored consultancy services designed around the unique needs of your business.</p>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- DETAILED SOLUTIONS -->
-  <section class="ftco-section bg-light" id="consulting-section">
-    <div class="container">
-
-      <div class="row justify-content-center mb-5">
-        <div class="col-md-9 text-center heading-section ftco-animate">
-          <span class="subheading">Customer Solutions</span>
-          <h2>Our Consulting Expertise</h2>
-          <p>We study, analyze, advise and implement practical solutions for hospitality businesses.</p>
-        </div>
-      </div>
-
-      <div class="row">
-
-        <div class="col-md-6 mb-4 ftco-animate">
-          <div class="bg-white p-4 h-100">
-            <h3>Asset Management &amp; Owner Advisory</h3>
-            <p>We provide expert oversight, analysis and strategic counsel to maximize the value and performance of hospitality investments.</p>
-            <ul>
-              <li>Strategic asset and capital planning</li>
-              <li>Acquisition and financing guidance</li>
-              <li>Brand and operator selection</li>
-              <li>Risk management and insurance advisory</li>
-              <li>Investment performance assessment</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 mb-4 ftco-animate">
-          <div class="bg-white p-4 h-100">
-            <h3>Operations &amp; Management Solutions</h3>
-            <p>We provide practical, actionable and cost-effective strategies to improve hospitality operations.</p>
-            <ul>
-              <li>Restaurant and bar operations</li>
-              <li>Management assessment</li>
-              <li>Sales and revenue management</li>
-              <li>Facilities management and engineering</li>
-              <li>Executive recruitment and placement</li>
-              <li>Financial and business assessment</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 mb-4 ftco-animate">
-          <div class="bg-white p-4 h-100">
-            <h3>Development Specialists</h3>
-            <p>We guide owners, developers and operators throughout the hospitality development process.</p>
-            <ul>
-              <li>Market and feasibility analysis</li>
-              <li>Site selection and land-use planning</li>
-              <li>Capital planning</li>
-              <li>Project management</li>
-              <li>Investment appraisal and evaluation</li>
-              <li>Hotel pre-opening support</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 mb-4 ftco-animate">
-          <div class="bg-white p-4 h-100">
-            <h3>Litigation &amp; Professional Support</h3>
-            <p>Our experienced consultants provide objective professional assistance to hospitality clients and their legal representatives.</p>
-            <ul>
-              <li>Expert witness services</li>
-              <li>Contract review and negotiation</li>
-              <li>Dispute resolution</li>
-              <li>Professional mediation</li>
-              <li>Arbitration support</li>
-              <li>Legal and regulatory advisory</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- SPECIALIST ADVISORY SERVICES -->
-  <section class="ftco-section" id="specialist-services-section">
-    <div class="container">
-
-      <div class="row justify-content-center mb-5">
-        <div class="col-md-10 text-center heading-section ftco-animate">
-          <span class="subheading">Specialist Expertise</span>
-          <h2 class="mb-4">More Ways We Support Hospitality Businesses</h2>
-          <p>Beyond our core consulting services, Raha HotelConsult Uganda provides focused advisory support across the full hospitality investment and operating cycle — from planning and development to performance improvement and long-term asset value.</p>
-        </div>
-      </div>
-
-      <div class="row">
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Strategic Asset &amp; Capital Planning</h3>
-            <p>Assess property operations and facilities, identify capital priorities, and plan revitalisation, redevelopment or new construction.</p>
-            <ul>
-              <li>Project cost and capital expenditure estimates</li>
-              <li>Cash-flow, profitability and return-on-investment analysis</li>
-              <li>Short- and long-term capital plans</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Hotel Acquisition &amp; Financing</h3>
-            <p>Support investors assessing hospitality opportunities and navigating the commercial considerations involved in hotel transactions.</p>
-            <ul>
-              <li>Investment and financial viability assessment</li>
-              <li>Land-use, contract and agreement review</li>
-              <li>Acquisition and financing advisory</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Brand Services &amp; Operator Selection</h3>
-            <p>Help owners evaluate hotel brands and operators while balancing brand requirements, guest experience and commercial objectives.</p>
-            <ul>
-              <li>Brand analysis and suitability</li>
-              <li>Operator selection and contract negotiation</li>
-              <li>Brand implementation guidance</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Restaurant, Bar &amp; Food Service</h3>
-            <p>Improve food, beverage and commercial foodservice operations from concept development through launch and ongoing management.</p>
-            <ul>
-              <li>Market and operational assessments</li>
-              <li>Menu, pricing and product strategies</li>
-              <li>Sales, service and operational improvement</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Financial &amp; Business Analysis</h3>
-            <p>Provide independent insight into business performance, financial controls and opportunities to strengthen processes and results.</p>
-            <ul>
-              <li>Business valuation and performance reviews</li>
-              <li>Accounting, budgeting and forecasting</li>
-              <li>Competitive analysis, CapEx planning and compliance reviews</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Sales, Marketing &amp; Revenue</h3>
-            <p>Help hospitality properties reach target market segments, improve direct sales and make informed revenue-management decisions.</p>
-            <ul>
-              <li>Market positioning and sales strategy</li>
-              <li>Revenue optimisation and distribution</li>
-              <li>Sales team development and performance review</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Executive Search &amp; Human Resources</h3>
-            <p>Support hospitality organisations with leadership recruitment, workforce development and constructive employee relations.</p>
-            <ul>
-              <li>Hospitality executive search and placement</li>
-              <li>Training and organisational development</li>
-              <li>Employee and labour-relations guidance</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Facilities &amp; Engineering</h3>
-            <p>Help owners and operators improve the condition, efficiency and useful life of their physical assets and engineering operations.</p>
-            <ul>
-              <li>Property and equipment assessments</li>
-              <li>Maintenance contracts and programming</li>
-              <li>Energy conservation and capital reinvestment planning</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Management &amp; Organisation Assessment</h3>
-            <p>Evaluate management capability, workplace culture, policies and procedures, then identify practical steps to improve service and productivity.</p>
-            <ul>
-              <li>Management and business performance appraisal</li>
-              <li>Organisational review and restructuring support</li>
-              <li>Service improvement, training and development</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Spas, Wellness &amp; Recreation</h3>
-            <p>Advise on the planning, development and operation of spa, wellness and recreation facilities within or beyond hospitality properties.</p>
-            <ul>
-              <li>Concept and facility planning</li>
-              <li>Staff selection and training</li>
-              <li>Service, product and operational guidance</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Risk Management &amp; Security</h3>
-            <p>Help hospitality businesses identify operational and financial risks and prepare practical procedures for business continuity.</p>
-            <ul>
-              <li>Operational risk and insurance review</li>
-              <li>Security training and recovery planning</li>
-              <li>Business interruption and information-security preparedness</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Development, Site Selection &amp; Valuation</h3>
-            <p>Guide developers and owners through property evaluation and key development decisions.</p>
-            <ul>
-              <li>Market feasibility and due diligence</li>
-              <li>Site selection, land use and planning</li>
-              <li>Hotel valuation and investment modelling</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4 mb-4 ftco-animate">
-          <div class="specialist-service-card h-100 p-4">
-            <h3>Custom Solutions &amp; Sale Readiness</h3>
-            <p>Help owners understand the strengths and improvement needs of a hospitality asset before a sale, transition or repositioning.</p>
-            <ul>
-              <li>Revenue, profitability and guest-satisfaction review</li>
-              <li>Physical-asset condition and repositioning priorities</li>
-              <li>Preparation for buyer due diligence and value enhancement</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="text-center mt-3">
-        <p>Tell us about your property, investment or operational challenge.</p>
-        <a href="#appointment-section" class="btn btn-primary py-3 px-4">Discuss Your Requirements</a>
-        <a href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20discuss%20your%20hospitality%20consulting%20services."
-           class="whatsapp-inline" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CLIENTS SECTION -->
-  <section class="ftco-section" id="clients-section">
-    <div class="container">
-
-      <div class="row justify-content-center mb-5 pb-2">
-        <div class="col-md-8 text-center heading-section ftco-animate">
-          <span class="subheading">Who We Serve</span>
-          <h2 class="mb-4">Our Clients</h2>
-          <p>We work with hospitality stakeholders seeking professional guidance, operational improvement and investment opportunities.</p>
-        </div>
-      </div>
-
-      <div class="row">
-
-        <div class="col-md-6 col-lg-3 mb-4 ftco-animate">
-          <div class="department-wrap p-4 text-center">
-            <div class="icon"><span class="icon-home"></span></div>
-            <h3>Hotel Owners</h3>
-            <p>Advisory services to improve hotel performance, asset value and profitability.</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3 mb-4 ftco-animate">
-          <div class="department-wrap p-4 text-center">
-            <div class="icon"><span class="icon-briefcase"></span></div>
-            <h3>Investors</h3>
-            <p>Investment analysis, feasibility studies and strategic financial guidance.</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3 mb-4 ftco-animate">
-          <div class="department-wrap p-4 text-center">
-            <div class="icon"><span class="icon-building"></span></div>
-            <h3>Developers</h3>
-            <p>Hospitality development support from concept through to implementation.</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3 mb-4 ftco-animate">
-          <div class="department-wrap p-4 text-center">
-            <div class="icon"><span class="icon-users"></span></div>
-            <h3>Hotel Operators</h3>
-            <p>Operational, management and revenue optimization solutions.</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- COMPANY STATISTICS -->
-  <section class="ftco-facts img ftco-counter" style="background-image: url('images/bg_3.jpg');">
-    <div class="overlay"></div>
-    <div class="container">
-      <div class="row d-flex align-items-center">
-
-        <div class="col-md-5 heading-section heading-section-white">
-          <span class="subheading">Our Experience</span>
-          <h2 class="mb-4">Hospitality Expertise Since 2006</h2>
-          <p>A multidisciplinary network of experienced hospitality professionals committed to delivering practical solutions.</p>
-          <p class="mb-0">
-            <a href="#appointment-section" class="btn btn-secondary px-4 py-3">Make an Appointment</a>
-          </p>
-        </div>
-
-        <div class="col-md-7">
-          <div class="row pt-4">
-
-            <div class="col-md-6 d-flex justify-content-center counter-wrap ftco-animate">
-              <div class="block-18">
-                <div class="text">
-                  <strong class="number" data-number="2006">2006</strong>
-                  <span>Year Established</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6 d-flex justify-content-center counter-wrap ftco-animate">
-              <div class="block-18">
-                <div class="text">
-                  <strong class="number" data-number="18">18</strong>
-                  <span>Consultants</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6 d-flex justify-content-center counter-wrap ftco-animate">
-              <div class="block-18">
-                <div class="text">
-                  <strong class="number" data-number="8">8</strong>
-                  <span>Consulting Service Areas</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6 d-flex justify-content-center counter-wrap ftco-animate">
-              <div class="block-18">
-                <div class="text">
-                  <strong class="number" data-number="30">30</strong>
-                  <span>Years of Industry Experience Among Consultants</span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- BLOG SECTION -->
-  <section class="ftco-section bg-light" id="blog-section">
-    <div class="container">
-
-      <div class="row justify-content-center mb-5 pb-5">
-        <div class="col-md-10 heading-section text-center ftco-animate">
-          <span class="subheading">Industry Insights</span>
-          <h2 class="mb-4">Hospitality News &amp; Insights</h2>
-          <p>Explore hospitality business insights, hotel development strategies and industry management solutions.</p>
-        </div>
-      </div>
-
-      <div class="row d-flex">
-
-        <div class="col-md-4 ftco-animate">
-          <div class="blog-entry">
-            <a href="blog-single.html" class="block-20" style="background-image: url('images/image_1.jpg');"></a>
-            <div class="text d-block">
-              <div class="meta mb-3">
-                <div>Hotel Development</div>
-                <div>Raha HotelConsult</div>
-              </div>
-              <h3 class="heading"><a href="blog-single.html">Key Considerations for Hotel Pre-opening</a></h3>
-              <p>Essential considerations for investors preparing to launch a successful hospitality establishment.</p>
-              <p><a href="blog-single.html" class="btn btn-primary py-2 px-3">Read More</a></p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 ftco-animate">
-          <div class="blog-entry">
-            <a href="blog-single.html" class="block-20" style="background-image: url('images/image_2.jpg');"></a>
-            <div class="text d-block">
-              <div class="meta mb-3">
-                <div>Hotel Franchising</div>
-                <div>Raha HotelConsult</div>
-              </div>
-              <h3 class="heading"><a href="blog-single.html">Choosing the Right International Hotel Brand</a></h3>
-              <p>Understanding how franchise brokerage can help local investors identify suitable hotel brands.</p>
-              <p><a href="blog-single.html" class="btn btn-primary py-2 px-3">Read More</a></p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 ftco-animate">
-          <div class="blog-entry">
-            <a href="blog-single.html" class="block-20" style="background-image: url('images/image_3.jpg');"></a>
-            <div class="text d-block">
-              <div class="meta mb-3">
-                <div>Business Management</div>
-                <div>Raha HotelConsult</div>
-              </div>
-              <h3 class="heading"><a href="blog-single.html">Improving Hotel Business Performance</a></h3>
-              <p>Practical strategies for improving operational efficiency, revenue and guest experience.</p>
-              <p><a href="blog-single.html" class="btn btn-primary py-2 px-3">Read More</a></p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CONSULTATION BANNER -->
-  <section class="ftco-section testimony-section img" style="background-image: url('images/bg_3.jpg');">
-    <div class="overlay"></div>
-    <div class="container">
-      <div class="row justify-content-center pb-3">
-        <div class="col-md-9 text-center heading-section heading-section-white ftco-animate">
-          <span class="subheading">Custom Solutions</span>
-          <h2 class="mb-4">Need to Speak to a Consultant?</h2>
-          <p>
+<p class="mb-0">
+<a class="btn btn-white px-4 py-3" href="#appointment-section">Speak to a Consultant</a>
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- OUR SERVICES -->
+<section class="ftco-section ftco-no-pt ftco-no-pb" id="services-section">
+<div class="container">
+<div class="row justify-content-center py-5">
+<div class="col-md-9 text-center heading-section ftco-animate">
+<span class="subheading">What We Do</span>
+<h2 class="mb-4">Hospitality Consulting Services</h2>
+<p>We provide comprehensive advisory services to hotel owners, investors, developers, operators and hospitality businesses.</p>
+</div>
+</div>
+</div>
+<div class="container-fluid px-0">
+<div class="row no-gutters">
+<div class="col-md-4 d-flex">
+<div class="img img-dept align-self-stretch" style="background-image: url('images/dept-1.jpg');"></div>
+</div>
+<div class="col-md-8">
+<div class="row no-gutters">
+<div class="col-md-4">
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-building"></span></div>
+<h3>Development Specialists</h3>
+<p>Market feasibility, site selection, project management and hotel development from concept to start-up.</p>
+</div>
+</div>
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-briefcase"></span></div>
+<h3>Operations &amp; Management</h3>
+<p>Practical and cost-effective hospitality management strategies and operational solutions.</p>
+</div>
+</div>
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-bar-chart"></span></div>
+<h3>Asset Management</h3>
+<p>Strategic advisory services to improve hotel asset value, performance and investment returns.</p>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-home"></span></div>
+<h3>Hotel Franchise Brokerage</h3>
+<p>Connecting local investors with suitable international hotel brands.</p>
+</div>
+</div>
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-globe"></span></div>
+<h3>Market Entry Consulting</h3>
+<p>Strategic guidance for hospitality investors entering new markets.</p>
+</div>
+</div>
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-line-chart"></span></div>
+<h3>Business Turnaround</h3>
+<p>Professional assessment and restructuring strategies for existing hospitality establishments.</p>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-clipboard"></span></div>
+<h3>Pre-opening Consulting</h3>
+<p>Hands-on support for hotel preparation, operational readiness and successful launch.</p>
+</div>
+</div>
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-balance-scale"></span></div>
+<h3>Litigation Support</h3>
+<p>Expert testimony, professional mediation, arbitration and hospitality contract advisory.</p>
+</div>
+</div>
+<div class="department-wrap p-4 ftco-animate">
+<div class="text p-2 text-center">
+<div class="icon"><span class="icon-users"></span></div>
+<h3>Custom Solutions</h3>
+<p>Tailored consultancy services designed around the unique needs of your business.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- DETAILED SOLUTIONS -->
+<section class="ftco-section bg-light" id="consulting-section">
+<div class="container">
+<div class="row justify-content-center mb-5">
+<div class="col-md-9 text-center heading-section ftco-animate">
+<span class="subheading">Customer Solutions</span>
+<h2>Our Consulting Expertise</h2>
+<p>We study, analyze, advise and implement practical solutions for hospitality businesses.</p>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-4 ftco-animate">
+<div class="bg-white p-4 h-100">
+<h3>Asset Management &amp; Owner Advisory</h3>
+<p>We provide expert oversight, analysis and strategic counsel to maximize the value and performance of hospitality investments.</p>
+<ul>
+<li>Strategic asset and capital planning</li>
+<li>Acquisition and financing guidance</li>
+<li>Brand and operator selection</li>
+<li>Risk management and insurance advisory</li>
+<li>Investment performance assessment</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 mb-4 ftco-animate">
+<div class="bg-white p-4 h-100">
+<h3>Operations &amp; Management Solutions</h3>
+<p>We provide practical, actionable and cost-effective strategies to improve hospitality operations.</p>
+<ul>
+<li>Restaurant and bar operations</li>
+<li>Management assessment</li>
+<li>Sales and revenue management</li>
+<li>Facilities management and engineering</li>
+<li>Executive recruitment and placement</li>
+<li>Financial and business assessment</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 mb-4 ftco-animate">
+<div class="bg-white p-4 h-100">
+<h3>Development Specialists</h3>
+<p>We guide owners, developers and operators throughout the hospitality development process.</p>
+<ul>
+<li>Market and feasibility analysis</li>
+<li>Site selection and land-use planning</li>
+<li>Capital planning</li>
+<li>Project management</li>
+<li>Investment appraisal and evaluation</li>
+<li>Hotel pre-opening support</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 mb-4 ftco-animate">
+<div class="bg-white p-4 h-100">
+<h3>Litigation &amp; Professional Support</h3>
+<p>Our experienced consultants provide objective professional assistance to hospitality clients and their legal representatives.</p>
+<ul>
+<li>Expert witness services</li>
+<li>Contract review and negotiation</li>
+<li>Dispute resolution</li>
+<li>Professional mediation</li>
+<li>Arbitration support</li>
+<li>Legal and regulatory advisory</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SPECIALIST ADVISORY SERVICES -->
+<section class="ftco-section" id="specialist-services-section">
+<div class="container">
+<div class="row justify-content-center mb-5">
+<div class="col-md-10 text-center heading-section ftco-animate">
+<span class="subheading">Specialist Expertise</span>
+<h2 class="mb-4">More Ways We Support Hospitality Businesses</h2>
+<p>Beyond our core consulting services, Raha HotelConsult Uganda provides focused advisory support across the full hospitality investment and operating cycle — from planning and development to performance improvement and long-term asset value.</p>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Strategic Asset &amp; Capital Planning</h3>
+<p>Assess property operations and facilities, identify capital priorities, and plan revitalisation, redevelopment or new construction.</p>
+<ul>
+<li>Project cost and capital expenditure estimates</li>
+<li>Cash-flow, profitability and return-on-investment analysis</li>
+<li>Short- and long-term capital plans</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Hotel Acquisition &amp; Financing</h3>
+<p>Support investors assessing hospitality opportunities and navigating the commercial considerations involved in hotel transactions.</p>
+<ul>
+<li>Investment and financial viability assessment</li>
+<li>Land-use, contract and agreement review</li>
+<li>Acquisition and financing advisory</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Brand Services &amp; Operator Selection</h3>
+<p>Help owners evaluate hotel brands and operators while balancing brand requirements, guest experience and commercial objectives.</p>
+<ul>
+<li>Brand analysis and suitability</li>
+<li>Operator selection and contract negotiation</li>
+<li>Brand implementation guidance</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Restaurant, Bar &amp; Food Service</h3>
+<p>Improve food, beverage and commercial foodservice operations from concept development through launch and ongoing management.</p>
+<ul>
+<li>Market and operational assessments</li>
+<li>Menu, pricing and product strategies</li>
+<li>Sales, service and operational improvement</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Financial &amp; Business Analysis</h3>
+<p>Provide independent insight into business performance, financial controls and opportunities to strengthen processes and results.</p>
+<ul>
+<li>Business valuation and performance reviews</li>
+<li>Accounting, budgeting and forecasting</li>
+<li>Competitive analysis, CapEx planning and compliance reviews</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Sales, Marketing &amp; Revenue</h3>
+<p>Help hospitality properties reach target market segments, improve direct sales and make informed revenue-management decisions.</p>
+<ul>
+<li>Market positioning and sales strategy</li>
+<li>Revenue optimisation and distribution</li>
+<li>Sales team development and performance review</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Executive Search &amp; Human Resources</h3>
+<p>Support hospitality organisations with leadership recruitment, workforce development and constructive employee relations.</p>
+<ul>
+<li>Hospitality executive search and placement</li>
+<li>Training and organisational development</li>
+<li>Employee and labour-relations guidance</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Facilities &amp; Engineering</h3>
+<p>Help owners and operators improve the condition, efficiency and useful life of their physical assets and engineering operations.</p>
+<ul>
+<li>Property and equipment assessments</li>
+<li>Maintenance contracts and programming</li>
+<li>Energy conservation and capital reinvestment planning</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Management &amp; Organisation Assessment</h3>
+<p>Evaluate management capability, workplace culture, policies and procedures, then identify practical steps to improve service and productivity.</p>
+<ul>
+<li>Management and business performance appraisal</li>
+<li>Organisational review and restructuring support</li>
+<li>Service improvement, training and development</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Spas, Wellness &amp; Recreation</h3>
+<p>Advise on the planning, development and operation of spa, wellness and recreation facilities within or beyond hospitality properties.</p>
+<ul>
+<li>Concept and facility planning</li>
+<li>Staff selection and training</li>
+<li>Service, product and operational guidance</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Risk Management &amp; Security</h3>
+<p>Help hospitality businesses identify operational and financial risks and prepare practical procedures for business continuity.</p>
+<ul>
+<li>Operational risk and insurance review</li>
+<li>Security training and recovery planning</li>
+<li>Business interruption and information-security preparedness</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Development, Site Selection &amp; Valuation</h3>
+<p>Guide developers and owners through property evaluation and key development decisions.</p>
+<ul>
+<li>Market feasibility and due diligence</li>
+<li>Site selection, land use and planning</li>
+<li>Hotel valuation and investment modelling</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+<div class="specialist-service-card h-100 p-4">
+<h3>Custom Solutions &amp; Sale Readiness</h3>
+<p>Help owners understand the strengths and improvement needs of a hospitality asset before a sale, transition or repositioning.</p>
+<ul>
+<li>Revenue, profitability and guest-satisfaction review</li>
+<li>Physical-asset condition and repositioning priorities</li>
+<li>Preparation for buyer due diligence and value enhancement</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="text-center mt-3">
+<p>Tell us about your property, investment or operational challenge.</p>
+<a class="btn btn-primary py-3 px-4" href="#appointment-section">Discuss Your Requirements</a>
+<a class="whatsapp-inline" href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20discuss%20your%20hospitality%20consulting%20services." rel="noopener noreferrer" target="_blank">WhatsApp Us</a>
+</div>
+</div>
+</section>
+<!-- CLIENTS / HOSPITALITY PORTFOLIO SECTION -->
+<section class="ftco-section bg-light" id="clients-section">
+<div class="container">
+<div class="row justify-content-center mb-5 pb-2">
+<div class="col-md-9 text-center heading-section ftco-animate">
+<span class="subheading">Our Hospitality Network</span>
+<h2 class="mb-4">Hotels, Lodges &amp; Hospitality Properties</h2>
+<p>Explore hospitality properties across Uganda. Select a property to learn more or visit its website. Only verified photographs hosted by the properties' own websites are used.</p>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="1">
+<article class="property-card h-100">
+<a aria-label="Visit Website - Igongo Country Hotel and Cultural Center" href="https://www.google.com/search?q=Igongo+Country+Hotel+and+Cultural+Center+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 01</span>
+<h3>Igongo Country Hotel and Cultural Center</h3>
+<p>A country hotel and cultural destination in the Ankole region, combining accommodation with opportunities to explore local heritage.</p>
+<a class="property-link" href="https://www.google.com/search?q=Igongo+Country+Hotel+and+Cultural+Center+official+website" rel="noopener noreferrer" target="_blank">Visit Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="2">
+<article class="property-card h-100">
+<a aria-label="Visit Website - Crystal Suite Hotel and Apartments" href="https://www.crystalsuitesug.com/" rel="noopener noreferrer" target="_blank">
+<img alt="Original photograph from the official website of Crystal Suite Hotel and Apartments" class="property-photo" loading="lazy" src="https://www.crystalsuitesug.com/wp-content/uploads/2020/10/Hotel-rms-port-13A9738.jpg"/>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 02</span>
+<h3>Crystal Suite Hotel and Apartments</h3>
+<p>A Kampala accommodation option offering hotel rooms and apartment-style stays, with dining and wellness facilities.</p>
+<a class="property-link" href="https://www.crystalsuitesug.com/" rel="noopener noreferrer" target="_blank">Visit Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="3">
+<article class="property-card h-100">
+<a aria-label="Visit Website - The Emin Pasha Hotel" href="https://www.eminpasha.com/" rel="noopener noreferrer" target="_blank">
+<img alt="Original photograph from the official website of The Emin Pasha Hotel" class="property-photo" loading="lazy" src="https://www.eminpasha.com/_next/image?q=75&amp;url=%2F_next%2Fstatic%2Fmedia%2Fdd0csmttldfvqdwjhjxn.3vhyxmm-5lblc.webp&amp;w=3840"/>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 03</span>
+<h3>The Emin Pasha Hotel</h3>
+<p>A boutique hotel in Kampala known for its garden setting, accommodation, dining and spa experience.</p>
+<a class="property-link" href="https://www.eminpasha.com/" rel="noopener noreferrer" target="_blank">Visit Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="4">
+<article class="property-card h-100">
+<a aria-label="Find Website - Glory Summit Hotel Hoima" href="https://www.google.com/search?q=Glory+Summit+Hotel+Hoima+official+website" rel="noopener noreferrer" target="_blank">
+<img alt="Original photograph from the official website of Glory Summit Hotel Hoima" class="property-photo" loading="lazy" src="https://glorysummithotel.com/wp-content/uploads/2026/07/IMG_20250114_100030_321-scaled.jpg"/>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 04</span>
+<h3>Glory Summit Hotel Hoima</h3>
+<p>A hospitality property in Hoima serving visitors to the city and the wider Bunyoro region.</p>
+<a class="property-link" href="https://www.google.com/search?q=Glory+Summit+Hotel+Hoima+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="5">
+<article class="property-card h-100">
+<a aria-label="Find Website - Just Kicking Sports Bar" href="https://www.google.com/search?q=Just+Kicking+Sports+Bar+Uganda+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 05</span>
+<h3>Just Kicking Sports Bar</h3>
+<p>A sports-bar venue for socialising, refreshments and watching live sporting events.</p>
+<a class="property-link" href="https://www.google.com/search?q=Just+Kicking+Sports+Bar+Uganda+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="6">
+<article class="property-card h-100">
+<a aria-label="Find Website - The Metropolitan Hotel Kampala" href="https://www.google.com/search?q=The+Metropolitan+Hotel+Kampala+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 06</span>
+<h3>The Metropolitan Hotel Kampala</h3>
+<p>A Kampala hospitality property serving business and leisure visitors to the city.</p>
+<a class="property-link" href="https://www.google.com/search?q=The+Metropolitan+Hotel+Kampala+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="7" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Mayfair Casino - Kampala" href="https://www.google.com/search?q=Mayfair+Casino+Kampala+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 07</span>
+<h3>Mayfair Casino - Kampala</h3>
+<p>A Kampala entertainment destination combining casino gaming and hospitality services.</p>
+<a class="property-link" href="https://www.google.com/search?q=Mayfair+Casino+Kampala+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="8" hidden="">
+<article class="property-card h-100">
+<a aria-label="Visit Website - Kikorongo Safari Lodge" href="https://tilengasafaris.africa/lodges/kikorongo-safari-lodge/" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 08</span>
+<h3>Kikorongo Safari Lodge</h3>
+<p>A safari lodge near Queen Elizabeth National Park, overlooking the Lake George and Lake Kikorongo landscape.</p>
+<a class="property-link" href="https://tilengasafaris.africa/lodges/kikorongo-safari-lodge/" rel="noopener noreferrer" target="_blank">Visit Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="9" hidden="">
+<article class="property-card h-100">
+<a aria-label="Visit Website - Tilenga Safari Lodge" href="https://tilengasafarilodge.com/" rel="noopener noreferrer" target="_blank">
+<img alt="Original photograph from the official website of Tilenga Safari Lodge" class="property-photo" loading="lazy" src="https://cdn.sanity.io/images/owt4jmmw/production/2eb5ab0ca26ee2f2ec68606d6b33262b4f673de9-1798x1200.jpg"/>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 09</span>
+<h3>Tilenga Safari Lodge</h3>
+<p>A safari lodge on the northern boundary of Murchison Falls National Park, with views towards the Albert Nile.</p>
+<a class="property-link" href="https://tilengasafarilodge.com/" rel="noopener noreferrer" target="_blank">Visit Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="10" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Bunyonyi Eco Resort - Kyahuje" href="https://www.google.com/search?q=Bunyonyi+Eco+Resort+Kyahuje+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 10</span>
+<h3>Bunyonyi Eco Resort - Kyahuje</h3>
+<p>An eco-oriented lakeside retreat in the Lake Bunyonyi area, suited to visitors seeking a nature-based stay.</p>
+<a class="property-link" href="https://www.google.com/search?q=Bunyonyi+Eco+Resort+Kyahuje+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="11" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Victoria Forest Resort, Kalangala" href="https://www.google.com/search?q=Victoria+Forest+Resort+Kalangala+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 11</span>
+<h3>Victoria Forest Resort, Kalangala</h3>
+<p>A resort on Bugala Island in the Ssese Islands, offering a forest-and-lakeside setting on Lake Victoria.</p>
+<a class="property-link" href="https://www.google.com/search?q=Victoria+Forest+Resort+Kalangala+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="12" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Garuga Resort Beach" href="https://www.google.com/search?q=Garuga+Resort+Beach+Uganda+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 12</span>
+<h3>Garuga Resort Beach</h3>
+<p>A lakeside resort destination on the shores of Lake Victoria, in the Garuga area.</p>
+<a class="property-link" href="https://www.google.com/search?q=Garuga+Resort+Beach+Uganda+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="13" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Abba Hotel Namugongo" href="https://www.google.com/search?q=Abba+Hotel+Namugongo+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 13</span>
+<h3>Abba Hotel Namugongo</h3>
+<p>A hotel in the Namugongo area serving guests visiting the Kampala metropolitan area and nearby attractions.</p>
+<a class="property-link" href="https://www.google.com/search?q=Abba+Hotel+Namugongo+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="14" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Remmings Hotel Nakulabye" href="https://www.google.com/search?q=Remmings+Hotel+Nakulabye+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 14</span>
+<h3>Remmings Hotel Nakulabye</h3>
+<p>A hotel in Nakulabye, Kampala, providing accommodation for visitors and local guests.</p>
+<a class="property-link" href="https://www.google.com/search?q=Remmings+Hotel+Nakulabye+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="15" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Pearl Lodges Uganda" href="https://www.google.com/search?q=Pearl+Lodges+Uganda+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 15</span>
+<h3>Pearl Lodges Uganda</h3>
+<p>A Ugandan lodge and accommodation brand for travellers exploring the country's destinations.</p>
+<a class="property-link" href="https://www.google.com/search?q=Pearl+Lodges+Uganda+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="16" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Catch The Sun - Bugolobi" href="https://www.google.com/search?q=Catch+The+Sun+Bugolobi+Uganda+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 16</span>
+<h3>Catch The Sun - Bugolobi</h3>
+<p>A Bugolobi hospitality and leisure venue for guests looking to relax, dine and socialise.</p>
+<a class="property-link" href="https://www.google.com/search?q=Catch+The+Sun+Bugolobi+Uganda+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="17" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Crowne Hotel Hoima" href="https://www.google.com/search?q=Crowne+Hotel+Hoima+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 17</span>
+<h3>Crowne Hotel Hoima</h3>
+<p>A hotel in Hoima serving business, leisure and regional travellers.</p>
+<a class="property-link" href="https://www.google.com/search?q=Crowne+Hotel+Hoima+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="18" hidden="">
+<article class="property-card h-100">
+<a aria-label="Visit Website - Western Meridian Hotel Bushenyi" href="https://www.meridianhotel.co.ug/" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 18</span>
+<h3>Western Meridian Hotel Bushenyi</h3>
+<p>A hotel in Bushenyi offering accommodation and dining, with facilities for visitors to the western region.</p>
+<a class="property-link" href="https://www.meridianhotel.co.ug/" rel="noopener noreferrer" target="_blank">Visit Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="19" hidden="">
+<article class="property-card h-100">
+<a aria-label="Visit Website - Tuuza Hotel Bushenyi" href="https://tuzzahotelbushenyi.com/" rel="noopener noreferrer" target="_blank">
+<img alt="Original photograph from the official website of Tuuza Hotel Bushenyi" class="property-photo" loading="lazy" src="https://tuzzahotelbushenyi.com/wp-content/uploads/revslider/home-1/Tuzza-Hotel-045.jpg"/>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 19</span>
+<h3>Tuuza Hotel Bushenyi</h3>
+<p>A Bushenyi hotel and restaurant offering accommodation and a base for exploring attractions in the region.</p>
+<a class="property-link" href="https://tuzzahotelbushenyi.com/" rel="noopener noreferrer" target="_blank">Visit Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="20" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Gorilla Shades Lodge - Bwindi" href="https://www.google.com/search?q=Gorilla+Shades+Lodge+Bwindi+official+website" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 20</span>
+<h3>Gorilla Shades Lodge - Bwindi</h3>
+<p>A lodge in the Bwindi area, positioned for visitors exploring the forest and gorilla-tracking experiences.</p>
+<a class="property-link" href="https://www.google.com/search?q=Gorilla+Shades+Lodge+Bwindi+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="21" hidden="">
+<article class="property-card h-100">
+<a aria-label="Find Website - Keije Bunyonyi Lodge" href="https://www.google.com/search?q=Keije+Bunyonyi+Lodge+official+website" rel="noopener noreferrer" target="_blank">
+<img alt="Original photograph from the official website of Keije Bunyonyi Lodge" class="property-photo" loading="lazy" src="https://www.keijeresortbunyonyi.com/wp-content/uploads/2026/01/Keije-Resort-Bunyonyi-View-of-the-lake-on-the-balcony-1024x683.jpg"/>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 21</span>
+<h3>Keije Bunyonyi Lodge</h3>
+<p>A lodge in the Lake Bunyonyi area, offering a base for visitors enjoying the lake and surrounding highlands.</p>
+<a class="property-link" href="https://www.google.com/search?q=Keije+Bunyonyi+Lodge+official+website" rel="noopener noreferrer" target="_blank">Find Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<div class="col-md-6 col-lg-4 mb-4 ftco-animate" data-client-card="22" hidden="">
+<article class="property-card h-100">
+<a aria-label="Visit Website - The Heritage Lodges, Habuharo" href="https://heritagelodgesuganda.com/" rel="noopener noreferrer" target="_blank">
+<div aria-label="Official property photograph not yet verified" class="property-photo property-photo-placeholder" role="img">Official photo coming soon</div>
+</a>
+<div class="property-card-body">
+<span class="property-number">PROPERTY 22</span>
+<h3>The Heritage Lodges, Habuharo</h3>
+<p>A lodge on Habuharo Island in Lake Bunyonyi, with self-contained tented accommodation and nature-based activities.</p>
+<a class="property-link" href="https://heritagelodgesuganda.com/" rel="noopener noreferrer" target="_blank">Visit Website <span aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+</div><div class="clients-carousel-controls"><button aria-label="Show previous clients" class="clients-arrow clients-prev" disabled="disabled" type="button">‹</button><span aria-live="polite" class="clients-page-status">Showing 1–6 of 22 clients</span><button aria-label="Show more clients" class="clients-arrow clients-next" type="button">›</button></div>
+<div class="text-center mt-4">
+<p>Would you like to discuss hospitality consulting, management or development?</p>
+<a class="btn btn-primary py-3 px-4" href="#appointment-section">Talk to Raha HotelConsult</a>
+</div>
+</div>
+</section>
+<!-- COMPANY STATISTICS -->
+<section class="ftco-facts img ftco-counter" style="background-image: url('images/bg_3.jpg');">
+<div class="overlay"></div>
+<div class="container">
+<div class="row d-flex align-items-center">
+<div class="col-md-5 heading-section heading-section-white">
+<span class="subheading">Our Experience</span>
+<h2 class="mb-4">Hospitality Expertise Since 2006</h2>
+<p>A multidisciplinary network of experienced hospitality professionals committed to delivering practical solutions.</p>
+<p class="mb-0">
+<a class="btn btn-secondary px-4 py-3" href="#appointment-section">Make an Appointment</a>
+</p>
+</div>
+<div class="col-md-7">
+<div class="row pt-4">
+<div class="col-md-6 d-flex justify-content-center counter-wrap ftco-animate">
+<div class="block-18">
+<div class="text">
+<strong class="number" data-number="2006">2006</strong>
+<span>Year Established</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 d-flex justify-content-center counter-wrap ftco-animate">
+<div class="block-18">
+<div class="text">
+<strong class="number" data-number="18">18</strong>
+<span>Consultants</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 d-flex justify-content-center counter-wrap ftco-animate">
+<div class="block-18">
+<div class="text">
+<strong class="number" data-number="8">8</strong>
+<span>Consulting Service Areas</span>
+</div>
+</div>
+</div>
+<div class="col-md-6 d-flex justify-content-center counter-wrap ftco-animate">
+<div class="block-18">
+<div class="text">
+<strong class="number" data-number="30">30</strong>
+<span>Years of Industry Experience Among Consultants</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BLOG SECTION -->
+<section class="ftco-section bg-light" id="blog-section">
+<div class="container">
+<div class="row justify-content-center mb-5 pb-5">
+<div class="col-md-10 heading-section text-center ftco-animate">
+<span class="subheading">Industry Insights</span>
+<h2 class="mb-4">Hospitality News &amp; Insights</h2>
+<p>Explore hospitality business insights, hotel development strategies and industry management solutions.</p>
+</div>
+</div>
+<div class="row d-flex">
+<div class="col-md-4 ftco-animate">
+<div class="blog-entry">
+<a class="block-20" style="background-image: url('images/image_1.jpg');"></a>
+<div class="text d-block">
+<div class="meta mb-3">
+<div>Hotel Development</div>
+<div>Raha HotelConsult</div>
+</div>
+<h3 class="heading"><a>Key Considerations for Hotel Pre-opening</a></h3>
+<p>Essential considerations for investors preparing to launch a successful hospitality establishment.</p>
+<p><button aria-controls="insight-detail-preopening" aria-expanded="false" class="btn btn-primary py-2 px-3 insight-toggle" type="button">Read More</button></p>
+<div class="insight-detail" hidden="" id="insight-detail-preopening" tabindex="-1"><p>A successful hotel opening begins well before the first guest arrives. Investors should align the concept, target market, development budget and operating model before committing to a launch date.</p><p>Raha HotelConsult can support a structured pre-opening programme covering:</p><ul class="insight-detail-list"><li>Market research, feasibility and competitor benchmarking.</li><li>Concept development, positioning and room, restaurant and facility planning.</li><li>Operating budgets, staffing structures and recruitment priorities.</li><li>Standard operating procedures, service standards and team training.</li><li>Supplier selection, procurement planning and opening-stock controls.</li><li>Sales, marketing, distribution and a practical launch plan.</li></ul><p>A readiness review should test people, processes, facilities, systems and commercial plans together. This helps identify gaps early and gives owners a clearer view of the resources required to open confidently.</p><p><a class="btn btn-secondary py-2 px-3" href="#appointment-section">Discuss this with Raha</a></p></div></div>
+</div>
+</div>
+<div class="col-md-4 ftco-animate">
+<div class="blog-entry">
+<a class="block-20" style="background-image: url('images/image_2.jpg');"></a>
+<div class="text d-block">
+<div class="meta mb-3">
+<div>Hotel Franchising</div>
+<div>Raha HotelConsult</div>
+</div>
+<h3 class="heading"><a>Choosing the Right International Hotel Brand</a></h3>
+<p>Understanding how franchise brokerage can help local investors identify suitable hotel brands.</p>
+<p><button aria-controls="insight-detail-franchise" aria-expanded="false" class="btn btn-primary py-2 px-3 insight-toggle" type="button">Read More</button></p>
+<div class="insight-detail" hidden="" id="insight-detail-franchise" tabindex="-1"><p>Selecting a hotel brand is a strategic investment decision. A recognised name can support visibility and distribution, but the right choice must also fit the property, location, guest profile and owner's financial objectives.</p><p>Before approaching a brand or signing an agreement, investors should assess:</p><ul class="insight-detail-list"><li>The destination's demand drivers, guest segments and competitive hotel supply.</li><li>Brand positioning, standards, reputation and suitability for the proposed property.</li><li>Franchise, licence or management options and the responsibilities attached to each.</li><li>Initial fees, ongoing charges, required capital expenditure and projected returns.</li><li>Reservation systems, loyalty programmes, sales support and distribution reach.</li><li>Design, technology, quality-assurance and operating requirements.</li><li>Agreement duration, renewal terms, performance tests and exit provisions.</li></ul><p>An independent feasibility and brand-fit assessment can help owners compare alternatives, understand the commercial commitments and negotiate from a more informed position.</p><p><a class="btn btn-secondary py-2 px-3" href="#appointment-section">Discuss this with Raha</a></p></div></div>
+</div>
+</div>
+<div class="col-md-4 ftco-animate">
+<div class="blog-entry">
+<a class="block-20" style="background-image: url('images/image_3.jpg');"></a>
+<div class="text d-block">
+<div class="meta mb-3">
+<div>Business Management</div>
+<div>Raha HotelConsult</div>
+</div>
+<h3 class="heading"><a>Improving Hotel Business Performance</a></h3>
+<p>Practical strategies for improving operational efficiency, revenue and guest experience.</p>
+<p><button aria-controls="insight-detail-performance" aria-expanded="false" class="btn btn-primary py-2 px-3 insight-toggle" type="button">Read More</button></p>
+<div class="insight-detail" hidden="" id="insight-detail-performance" tabindex="-1"><p>Improving hotel performance requires more than increasing occupancy. Owners and managers need a clear picture of revenue quality, operating costs, guest experience, team capability and the condition of the asset.</p><p>A practical performance-improvement review can examine:</p><ul class="insight-detail-list"><li>Occupancy, average daily rate, revenue per available room and channel profitability.</li><li>Pricing, forecasting, inventory controls and revenue-management practices.</li><li>Food and beverage margins, purchasing, stock control and waste.</li><li>Payroll, productivity, departmental costs and operating procedures.</li><li>Guest feedback, service recovery, online reputation and repeat business.</li><li>Sales activity, market segments, digital presence and direct bookings.</li><li>Maintenance planning, energy use, capital priorities and asset condition.</li></ul><p>The findings should be converted into an action plan with assigned responsibilities, measurable targets and regular reviews. This makes it easier to track progress and sustain improvements.</p><p><a class="btn btn-secondary py-2 px-3" href="#appointment-section">Discuss this with Raha</a></p></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CONSULTATION BANNER -->
+<section class="ftco-section testimony-section img" style="background-image: url('images/bg_3.jpg');">
+<div class="overlay"></div>
+<div class="container">
+<div class="row justify-content-center pb-3">
+<div class="col-md-9 text-center heading-section heading-section-white ftco-animate">
+<span class="subheading">Custom Solutions</span>
+<h2 class="mb-4">Need to Speak to a Consultant?</h2>
+<p>
             Every hospitality business is unique. Whether you need
             investment guidance, operational support, franchise
             brokerage or business turnaround solutions, our team
             is ready to assist.
           </p>
-          <p>
-            <a href="#appointment-section" class="btn btn-primary py-3 px-4">Request a Consultation</a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT SECTION -->
-  <section class="ftco-section contact-section" id="contact-section">
-    <div class="container">
-
-      <div class="row justify-content-center mb-5 pb-3">
-        <div class="col-md-7 heading-section text-center ftco-animate">
-          <span class="subheading">Get In Touch</span>
-          <h2 class="mb-4">Contact Us</h2>
-
-          <p>
-            <a class="whatsapp-inline"
-               href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20make%20an%20inquiry."
-               target="_blank" rel="noopener noreferrer">WhatsApp Raha HotelConsult</a>
-          </p>
-
-          <p>Get in touch with Raha HotelConsult Uganda for professional hospitality consultancy services.</p>
-        </div>
-      </div>
-
-      <div class="row d-flex contact-info mb-5">
-
-        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          <div class="align-self-stretch box p-4 text-center bg-light">
-            <div class="icon d-flex align-items-center justify-content-center"><span class="icon-map-signs"></span></div>
-            <h3 class="mb-4">Office Address</h3>
-            <p>Plot 76, Bombo Road, Shoal House, 1st Floor, Suite 4, Kampala, Uganda.</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          <div class="align-self-stretch box p-4 text-center bg-light">
-            <div class="icon d-flex align-items-center justify-content-center"><span class="icon-phone2"></span></div>
-            <h3 class="mb-4">Contact Number</h3>
-            <p><a href="tel:+256772642101">+256 772 642101</a></p>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          <div class="align-self-stretch box p-4 text-center bg-light">
-            <div class="icon d-flex align-items-center justify-content-center"><span class="icon-paper-plane"></span></div>
-            <h3 class="mb-4">Email Address</h3>
-            <p><a href="mailto:habertmbere@gmail.com">habertmbere@gmail.com</a></p>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          <div class="align-self-stretch box p-4 text-center bg-light">
-            <div class="icon d-flex align-items-center justify-content-center"><span class="icon-globe"></span></div>
-            <h3 class="mb-4">Location</h3>
-            <p>Kampala, Uganda</p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- CONTACT FORM AND MAP -->
-      <div class="row no-gutters block-9">
-
-        <div class="col-md-6 order-md-last d-flex">
-
-          <form id="email-form-2"
-                data-email-form="true"
-                action="https://formsubmit.app/f/gzgypw2552"
-                method="POST"
-                class="bg-light p-5 contact-form">
-
-            <h3 class="mb-4">Drop Us a Line</h3>
-            <div class="form-email-status" role="status" aria-live="polite"></div>
-
-            <div aria-hidden="true" style="position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden;">
-              <label>Leave this field empty
-                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
-              </label>
-            </div>
-
-            <div class="form-group">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-            </div>
-
-            <div class="form-group">
-              <input type="tel" name="phone" class="form-control" placeholder="Your Phone Number" required>
-            </div>
-
-            <div class="form-group">
-              <input type="email" name="email" class="form-control" placeholder="Your Email" required>
-            </div>
-
-            <div class="form-group">
-              <input type="text" name="company" class="form-control" placeholder="Company Name">
-            </div>
-
-            <div class="form-group">
-              <select name="service" class="form-control" required>
-                <option value="">How Can We Help You?</option>
-                <option value="Hotel Development">Hotel Development</option>
-                <option value="Franchise Brokerage">Franchise Brokerage</option>
-                <option value="Pre-opening">Pre-opening</option>
-                <option value="Operations Management">Operations Management</option>
-                <option value="Asset Management">Asset Management</option>
-                <option value="Business Turnaround">Business Turnaround</option>
-                <option value="Litigation Support">Litigation Support</option>
-                <option value="Other">Other Services</option>
-                <option value="Strategic Asset &amp; Capital Planning">Strategic Asset &amp; Capital Planning</option>
-                <option value="Hotel Acquisition &amp; Financing">Hotel Acquisition &amp; Financing</option>
-                <option value="Brand Services &amp; Operator Selection">Brand Services &amp; Operator Selection</option>
-                <option value="Restaurant, Bar &amp; Food Service">Restaurant, Bar &amp; Food Service</option>
-                <option value="Financial &amp; Business Analysis">Financial &amp; Business Analysis</option>
-                <option value="Sales, Marketing &amp; Revenue Management">Sales, Marketing &amp; Revenue Management</option>
-                <option value="Executive Search &amp; Human Resources">Executive Search &amp; Human Resources</option>
-                <option value="Facilities Management &amp; Engineering">Facilities Management &amp; Engineering</option>
-                <option value="Management &amp; Organisation Assessment">Management &amp; Organisation Assessment</option>
-                <option value="Spas, Wellness &amp; Recreation">Spas, Wellness &amp; Recreation</option>
-                <option value="Risk Management &amp; Security">Risk Management &amp; Security</option>
-                <option value="Development, Site Selection &amp; Valuation">Development, Site Selection &amp; Valuation</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <textarea name="message" rows="5" maxlength="650" class="form-control"
-                        placeholder="Please elaborate on your requirements" required></textarea>
-            </div>
-
-            <div class="form-group">
-              <input type="submit" value="Send Message" class="btn btn-secondary py-3 px-5">
-            </div>
-
-            <input type="hidden" name="_subject" value="Raha HotelConsult Website - Contact Message">
-          </form>
-        </div>
-
-        <div class="col-md-6 d-flex">
-          <iframe title="Raha HotelConsult Office Location"
-                  src="https://maps.google.com/maps?q=Shoal%20House%20Bombo%20Road%20Kampala%20Uganda&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                  width="100%" height="100%" style="border:0; min-height:450px;"
-                  loading="lazy" allowfullscreen>
-          </iframe>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="ftco-footer ftco-section img" style="background-image: url('images/footer-bg.jpg');">
-    <div class="overlay"></div>
-
-    <div class="container-fluid px-md-5">
-      <div class="row mb-5">
-
-        <div class="col-md-3">
-          <div class="ftco-footer-widget mb-4">
-            <h2 class="ftco-heading-2">Raha HotelConsult</h2>
-            <p>A subsidiary of Raha Systems Limited, providing professional hospitality consultancy and hotel franchise brokerage services in Uganda and beyond.</p>
-          </div>
-        </div>
-
-        <div class="col-md-3">
-          <div class="ftco-footer-widget mb-4">
-            <h2 class="ftco-heading-2">Our Services</h2>
-            <ul class="list-unstyled">
-              <li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Hotel Development</a></li>
-              <li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Franchise Brokerage</a></li>
-              <li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Asset Management</a></li>
-              <li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Business Turnaround</a></li>
-              <li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Operations Management</a></li>
-              <li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Litigation Support</a></li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-3">
-          <div class="ftco-footer-widget mb-4">
-            <h2 class="ftco-heading-2">Quick Links</h2>
-            <ul class="list-unstyled">
-              <li><a href="#home-section">Home</a></li>
-              <li><a href="#about-section">About Us</a></li>
-              <li><a href="#services-section">Services</a></li>
-              <li><a href="#clients-section">Our Clients</a></li>
-              <li><a href="#founder-section">About the Founder</a></li>
-              <li><a href="#blog-section">Industry Insights</a></li>
-              <li><a href="#contact-section">Contact Us</a></li>
-              <li><a href="#appointment-section">Book Consultation</a></li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-md-3">
-          <div class="ftco-footer-widget mb-4">
-            <h2 class="ftco-heading-2">Contact Information</h2>
-
-            <div class="block-23 mb-3">
-              <ul>
-                <li>
-                  <span class="icon icon-map-marker"></span>
-                  <span class="text">Plot 76, Bombo Road, Shoal House, 1st Floor, Suite 4, Kampala, Uganda.</span>
-                </li>
-                <li>
-                  <a href="tel:+256772642101">
-                    <span class="icon icon-phone"></span>
-                    <span class="text">+256 772 642101</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="mailto:siiraplan@gmail.com">
-                    <span class="icon icon-envelope"></span>
-                    <span class="text">siiraplan@gmail.com</span>
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-
-      <div class="row">
-        <div class="col-md-12 text-center">
-          <p>
-            Copyright &copy;
+<p>
+<a class="btn btn-primary py-3 px-4" href="#appointment-section">Request a Consultation</a>
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT SECTION -->
+<section class="ftco-section contact-section" id="contact-section">
+<div class="container">
+<div class="row justify-content-center mb-5 pb-3">
+<div class="col-md-7 heading-section text-center ftco-animate">
+<span class="subheading">Get In Touch</span>
+<h2 class="mb-4">Contact Us</h2>
+<p>
+<a class="whatsapp-inline" href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20make%20an%20inquiry." rel="noopener noreferrer" target="_blank">WhatsApp Raha HotelConsult</a>
+</p>
+<p>Get in touch with Raha HotelConsult Uganda for professional hospitality consultancy services.</p>
+</div>
+</div>
+<div class="row d-flex contact-info mb-5">
+<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+<div class="align-self-stretch box p-4 text-center bg-light">
+<div class="icon d-flex align-items-center justify-content-center"><span class="icon-map-signs"></span></div>
+<h3 class="mb-4">Office Address</h3>
+<p>Plot 76, Bombo Road, Shoal House, 1st Floor, Suite 4, Kampala, Uganda.</p>
+</div>
+</div>
+<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+<div class="align-self-stretch box p-4 text-center bg-light">
+<div class="icon d-flex align-items-center justify-content-center"><span class="icon-phone2"></span></div>
+<h3 class="mb-4">Contact Number</h3>
+<p><a href="tel:+256772642101">+256 772 642101</a></p>
+</div>
+</div>
+<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+<div class="align-self-stretch box p-4 text-center bg-light">
+<div class="icon d-flex align-items-center justify-content-center"><span class="icon-paper-plane"></span></div>
+<h3 class="mb-4">Email Address</h3>
+<p><a href="mailto:habertmbere@gmail.com">habertmbere@gmail.com</a></p>
+</div>
+</div>
+<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+<div class="align-self-stretch box p-4 text-center bg-light">
+<div class="icon d-flex align-items-center justify-content-center"><span class="icon-globe"></span></div>
+<h3 class="mb-4">Location</h3>
+<p>Kampala, Uganda</p>
+</div>
+</div>
+</div>
+<!-- CONTACT FORM AND MAP -->
+<div class="row no-gutters block-9">
+<div class="col-md-6 order-md-last d-flex">
+<form action="https://formsubmit.app/f/gzgypw2552" class="bg-light p-5 contact-form" data-email-form="true" id="email-form-2" method="POST">
+<h3 class="mb-4">Drop Us a Line</h3>
+<div aria-live="polite" class="form-email-status" role="status"></div>
+<div aria-hidden="true" style="position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden;">
+<label>Leave this field empty
+                <input autocomplete="off" name="_gotcha" tabindex="-1" type="text"/>
+</label>
+</div>
+<div class="form-group">
+<input class="form-control" name="name" placeholder="Your Name" required="" type="text"/>
+</div>
+<div class="form-group">
+<input class="form-control" name="phone" placeholder="Your Phone Number" required="" type="tel"/>
+</div>
+<div class="form-group">
+<input class="form-control" name="email" placeholder="Your Email" required="" type="email"/>
+</div>
+<div class="form-group">
+<input class="form-control" name="company" placeholder="Company Name" type="text"/>
+</div>
+<div class="form-group">
+<select class="form-control" name="service" required="">
+<option value="">How Can We Help You?</option>
+<option value="Hotel Development">Hotel Development</option>
+<option value="Franchise Brokerage">Franchise Brokerage</option>
+<option value="Pre-opening">Pre-opening</option>
+<option value="Operations Management">Operations Management</option>
+<option value="Asset Management">Asset Management</option>
+<option value="Business Turnaround">Business Turnaround</option>
+<option value="Litigation Support">Litigation Support</option>
+<option value="Other">Other Services</option>
+<option value="Strategic Asset &amp; Capital Planning">Strategic Asset &amp; Capital Planning</option>
+<option value="Hotel Acquisition &amp; Financing">Hotel Acquisition &amp; Financing</option>
+<option value="Brand Services &amp; Operator Selection">Brand Services &amp; Operator Selection</option>
+<option value="Restaurant, Bar &amp; Food Service">Restaurant, Bar &amp; Food Service</option>
+<option value="Financial &amp; Business Analysis">Financial &amp; Business Analysis</option>
+<option value="Sales, Marketing &amp; Revenue Management">Sales, Marketing &amp; Revenue Management</option>
+<option value="Executive Search &amp; Human Resources">Executive Search &amp; Human Resources</option>
+<option value="Facilities Management &amp; Engineering">Facilities Management &amp; Engineering</option>
+<option value="Management &amp; Organisation Assessment">Management &amp; Organisation Assessment</option>
+<option value="Spas, Wellness &amp; Recreation">Spas, Wellness &amp; Recreation</option>
+<option value="Risk Management &amp; Security">Risk Management &amp; Security</option>
+<option value="Development, Site Selection &amp; Valuation">Development, Site Selection &amp; Valuation</option>
+</select>
+</div>
+<div class="form-group">
+<textarea class="form-control" maxlength="650" name="message" placeholder="Please elaborate on your requirements" required="" rows="5"></textarea>
+</div>
+<div class="form-group">
+<input class="btn btn-secondary py-3 px-5" type="submit" value="Send Message"/>
+</div>
+<input name="_subject" type="hidden" value="Raha HotelConsult Website - Contact Message"/>
+</form>
+</div>
+<div class="col-md-6 d-flex">
+<iframe allowfullscreen="" height="100%" loading="lazy" src="https://maps.google.com/maps?q=Shoal%20House%20Bombo%20Road%20Kampala%20Uganda&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="border:0; min-height:450px;" title="Raha HotelConsult Office Location" width="100%">
+</iframe>
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="ftco-footer ftco-section img" style="background-image: url('images/footer-bg.jpg');">
+<div class="overlay"></div>
+<div class="container-fluid px-md-5">
+<div class="row mb-5">
+<div class="col-md-3">
+<div class="ftco-footer-widget mb-4">
+<h2 class="ftco-heading-2">Raha HotelConsult</h2>
+<p>A subsidiary of Raha Systems Limited, providing professional hospitality consultancy and hotel franchise brokerage services in Uganda and beyond.</p>
+</div>
+</div>
+<div class="col-md-3">
+<div class="ftco-footer-widget mb-4">
+<h2 class="ftco-heading-2">Our Services</h2>
+<ul class="list-unstyled">
+<li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Hotel Development</a></li>
+<li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Franchise Brokerage</a></li>
+<li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Asset Management</a></li>
+<li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Business Turnaround</a></li>
+<li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Operations Management</a></li>
+<li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Litigation Support</a></li>
+</ul>
+</div>
+</div>
+<div class="col-md-3">
+<div class="ftco-footer-widget mb-4">
+<h2 class="ftco-heading-2">Quick Links</h2>
+<ul class="list-unstyled">
+<li><a href="#home-section">Home</a></li>
+<li><a href="#about-section">About Us</a></li>
+<li><a href="#services-section">Services</a></li>
+<li><a href="#clients-section">Our Clients</a></li>
+<li><a href="#founder-section">About the Founder</a></li>
+<li><a href="#blog-section">Industry Insights</a></li>
+<li><a href="#contact-section">Contact Us</a></li>
+<li><a href="#appointment-section">Book Consultation</a></li>
+</ul>
+</div>
+</div>
+<div class="col-md-3">
+<div class="ftco-footer-widget mb-4">
+<h2 class="ftco-heading-2">Contact Information</h2>
+<div class="block-23 mb-3">
+<ul>
+<li>
+<span class="icon icon-map-marker"></span>
+<span class="text">Plot 76, Bombo Road, Shoal House, 1st Floor, Suite 4, Kampala, Uganda.</span>
+</li>
+<li>
+<a href="tel:+256772642101">
+<span class="icon icon-phone"></span>
+<span class="text">+256 772 642101</span>
+</a>
+</li>
+<li>
+<a href="mailto:siiraplan@gmail.com">
+<span class="icon icon-envelope"></span>
+<span class="text">siiraplan@gmail.com</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-12 text-center">
+<p>
+            Copyright ©
             <script>document.write(new Date().getFullYear());</script>
             Raha Systems Limited. All rights reserved.
           </p>
-        </div>
-      </div>
-
-    </div>
-  </footer>
-
-  <!-- FLOATING WHATSAPP BUTTON -->
-  <a class="whatsapp-float"
-     href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20make%20an%20inquiry."
-     target="_blank" rel="noopener noreferrer"
-     aria-label="Chat with Raha HotelConsult on WhatsApp">
-
-    <svg viewBox="0 0 32 32" aria-hidden="true">
-      <path d="M16.04 2.67A13.24 13.24 0 0 0 4.68 22.72L2.8 29.33l6.77-1.78a13.3 13.3 0 1 0 6.47-24.88Zm0 24.05c-1.99 0-3.94-.53-5.65-1.54l-.4-.24-4.02 1.06 1.08-3.92-.26-.41a10.78 10.78 0 1 1 9.25 5.05Zm5.92-8.07c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.39-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.33c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"/>
-    </svg>
-
-    <span class="whatsapp-label">Chat on WhatsApp</span>
-  </a>
-
-  <!-- LOADER -->
-  <div id="ftco-loader" class="show fullscreen">
-    <svg class="circular" width="48px" height="48px">
-      <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/>
-      <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/>
-    </svg>
-  </div>
-
-  <!-- JAVASCRIPT LIBRARIES -->
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  <script src="js/main.js"></script>
-
-  <!-- FORMSUBMIT.APP EMAIL FORM JAVASCRIPT -->
-  <script>
+</div>
+</div>
+</div>
+</footer>
+<!-- FLOATING WHATSAPP BUTTON -->
+<a aria-label="Chat with Raha HotelConsult on WhatsApp" class="whatsapp-float" href="https://wa.me/256772642101?text=Hello%20Raha%20HotelConsult%2C%20I%20would%20like%20to%20make%20an%20inquiry." rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 32 32">
+<path d="M16.04 2.67A13.24 13.24 0 0 0 4.68 22.72L2.8 29.33l6.77-1.78a13.3 13.3 0 1 0 6.47-24.88Zm0 24.05c-1.99 0-3.94-.53-5.65-1.54l-.4-.24-4.02 1.06 1.08-3.92-.26-.41a10.78 10.78 0 1 1 9.25 5.05Zm5.92-8.07c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.39-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.33c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"></path>
+</svg>
+<span class="whatsapp-label">Chat on WhatsApp</span>
+</a>
+<!-- LOADER -->
+<div class="show fullscreen" id="ftco-loader">
+<svg class="circular" height="48px" width="48px">
+<circle class="path-bg" cx="24" cy="24" fill="none" r="22" stroke="#eeeeee" stroke-width="4"></circle>
+<circle class="path" cx="24" cy="24" fill="none" r="22" stroke="#F96D00" stroke-miterlimit="10" stroke-width="4"></circle>
+</svg>
+</div>
+<!-- JAVASCRIPT LIBRARIES -->
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery-migrate-3.0.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/jquery.stellar.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/jquery.magnific-popup.min.js"></script>
+<script src="js/aos.js"></script>
+<script src="js/jquery.animateNumber.min.js"></script>
+<script src="js/scrollax.min.js"></script>
+<script src="js/main.js"></script>
+<!-- FORMSUBMIT.APP EMAIL FORM JAVASCRIPT -->
+<script>
     document.addEventListener("DOMContentLoaded", function () {
 
       const formSubmitEndpoint = "https://formsubmit.app/f/gzgypw2552";
@@ -1439,6 +1579,46 @@
 
     });
   </script>
+<script>
+(function () {
+  var section = document.getElementById("clients-section");
+  if (!section) return;
+  var cards = Array.prototype.slice.call(section.querySelectorAll("[data-client-card]"));
+  var prev = section.querySelector(".clients-prev");
+  var next = section.querySelector(".clients-next");
+  var status = section.querySelector(".clients-page-status");
+  var perPage = 6, page = 0, pageCount = Math.ceil(cards.length / perPage);
+  function showPage(nextPage) {
+    page = Math.max(0, Math.min(pageCount - 1, nextPage));
+    var start = page * perPage, end = Math.min(start + perPage, cards.length);
+    cards.forEach(function (card, index) { card.hidden = !(index >= start && index < end); });
+    if (prev) prev.disabled = page === 0;
+    if (next) next.disabled = page >= pageCount - 1;
+    if (status) status.textContent = "Showing " + (start + 1) + "–" + end + " of " + cards.length + " clients";
+  }
+  if (prev) prev.addEventListener("click", function () { showPage(page - 1); });
+  if (next) next.addEventListener("click", function () { showPage(page + 1); });
+  showPage(0);
+})();
+</script><script>
+(function () {
+  var buttons = document.querySelectorAll("#blog-section .insight-toggle");
+  buttons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var panelId = button.getAttribute("aria-controls");
+      var panel = document.getElementById(panelId);
+      if (!panel) return;
 
-</body>
+      var isOpen = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!isOpen));
+      panel.hidden = isOpen;
+      button.textContent = isOpen ? "Read More" : "Show Less";
+
+      if (!isOpen) {
+        panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    });
+  });
+})();
+</script></body>
 </html>
